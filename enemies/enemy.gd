@@ -2,10 +2,19 @@ extends CharacterBody2D
 
 class_name Enemy
 
-@export var health: int = 5
+@export var Health: int = 5
+@export var Max_speed: float = 200
+@export var Acceleration: float = 400
+@export var Friction: float = 8.5
 
 func _ready() -> void:
 	pass
 
 func _physics_process(delta: float) -> void:
-	pass
+	var input: Vector2 = Vector2(Input.get_action_strength("ui_right") - Input.get_action_strength("ui_left"), Input.get_action_strength("ui_down") - Input.get_action_strength("ui_up")).normalized()
+	 
+	var velocity_weight_x: float = 1.0 - exp( -(Acceleration if input.x else Friction) * delta) 
+	velocity.x = lerp(velocity.x, input.x * Max_speed, velocity_weight_x)
+	
+	var velocity_weight_y: float = 1.0 - exp( -(Acceleration if input.y else Friction) * delta) 
+	velocity.x = lerp(velocity.y, input.y * Max_speed, velocity_weight_y)
