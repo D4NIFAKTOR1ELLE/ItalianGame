@@ -1,8 +1,7 @@
 TODO
 
 MAIN
-- Complete Session.TSCN and have functioning timeout
-- Session ProgressBar
+- Fix the pulling from Game dishes array to not pop all 3 candidates
 - MUSIC
 
 OPTIONAL

@@ -7,4 +7,5 @@ class_name DishButton
 @onready var difficulty_bar: ProgressBar = $DifficultyBar
 
 func _on_pressed(resource: DishRes) -> void:
+	Game.dish_selection.forward_dishes(resource)
 	Game.enter_session(resource)

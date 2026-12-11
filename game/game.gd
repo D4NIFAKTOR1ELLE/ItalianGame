@@ -7,7 +7,10 @@ var hand: Hand
 var score: int = 0
 var dishes_completed: Array[DishRes] = []
 
+var dishes: Array[String]
+
 func start_game():
+	dishes = Globals.dish_table.values()
 	dish_selection = Globals.dish_selection.instantiate()
 	add_child(dish_selection)
 
@@ -38,11 +41,13 @@ func finish_game() -> void:
 	add_child(end_screen)
 
 func teardown():
-	dish_selection = null
-	session = null
+	if dish_selection:
+		dish_selection.queue_free()
+	if session:
+		session.queue_free()
 	score = 0
 	dishes_completed = []
 	
 	var start_screen = Globals.start_screen.instantiate()
-	add_child(start_screen)
+	get_tree().root.add_child(start_screen)
 	

@@ -4,14 +4,15 @@ extends CanvasLayer
 
 var dishes: Array[String]
 var menu_count: int = 3
+var chosen_candidates: Array
 
 func _ready() -> void:
-	dishes = Globals.dish_table.values()
+	dishes = Game.dishes
 	pick_random_dishes()
 
 func pick_random_dishes() -> void:
-	var chosen_candidates: Array
 	dishes.shuffle()
+	chosen_candidates = []
 	
 	for i: int in range(menu_count):
 		var new_button: Button = Globals.dish_button.instantiate()
@@ -32,6 +33,11 @@ func pick_random_dishes() -> void:
 		current_button.pressed.connect(current_button._on_pressed.bind(dish_resource))
 		
 		counter += 1
+
+func forward_dishes(resource: DishRes):
+	chosen_candidates.erase(resource)
+	dishes.append_array(chosen_candidates)
+	Game.dishes = dishes
 
 func _on_end_game_pressed() -> void:
 	Game.finish_game()

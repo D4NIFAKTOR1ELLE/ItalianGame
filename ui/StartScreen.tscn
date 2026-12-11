@@ -48,13 +48,17 @@ offset_right = 3.0
 offset_bottom = -9.222229
 metadata/_edit_use_anchors_ = true
 
-[node name="Start" type="Button" parent="BG/Options" unique_id=1857748556]
-layout_mode = 2
+[node name="Start" type="Button" parent="BG" unique_id=1857748556]
+layout_mode = 0
+offset_left = 493.0
+offset_top = 501.0
+offset_right = 785.0
+offset_bottom = 579.0
 size_flags_vertical = 3
-text = "START GAME"
+text = "ENTER THE RESTAURANT"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1102416183]
 volume_db = -17.175
 autoplay = true
 
-[connection signal="pressed" from="BG/Options/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="BG/Start" to="." method="_on_start_pressed"]

@@ -13,9 +13,9 @@ metadata/_edit_use_anchors_ = true
 [node name="DishName" type="Label" parent="." unique_id=1336495746]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.035805628
+anchor_left = 0.06649616
 anchor_top = 0.17213115
-anchor_right = 0.45012787
+anchor_right = 0.48081842
 anchor_bottom = 0.5
 theme_override_font_sizes/font_size = 23
 text = "[NAME]"
@@ -24,12 +24,14 @@ metadata/_edit_use_anchors_ = true
 [node name="DishDescription" type="Label" parent="." unique_id=1558625556]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.040920716
-anchor_top = 0.55737704
-anchor_right = 0.45524296
-anchor_bottom = 0.8852459
+anchor_left = 0.18414322
+anchor_top = 0.59016395
+anchor_right = 0.8337596
+anchor_bottom = 0.8114754
 theme_override_font_sizes/font_size = 13
 text = "[DESCRIPTION]"
+horizontal_alignment = 1
+vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="DifficultyBar" type="ProgressBar" parent="." unique_id=232498376]
@@ -39,6 +41,7 @@ anchor_left = 0.59079283
 anchor_top = 0.21311475
 anchor_right = 0.96163684
 anchor_bottom = 0.46721312
+mouse_filter = 2
 max_value = 5.0
 step = 1.0
 fill_mode = 1
