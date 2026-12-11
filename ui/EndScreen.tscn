@@ -20,74 +20,30 @@ metadata/_edit_use_anchors_ = true
 [node name="Title" type="RichTextLabel" parent="BG" unique_id=1815335575]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.1736111
-anchor_top = 0.054012347
-anchor_right = 0.8307292
-anchor_bottom = 0.27006173
-offset_left = 6.3541718
-offset_top = 7.8657417
-offset_right = 6.354187
-offset_bottom = 7.865738
+anchor_left = 0.17902814
+anchor_top = 0.06576981
+anchor_right = 0.5524297
+anchor_bottom = 0.20926756
 grow_horizontal = 2
 theme_override_font_sizes/normal_font_size = 50
 bbcode_enabled = true
-text = "[center]SAMPLE TEXT[/center]"
+text = "YOUR TOTAL"
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="GridContainer" type="GridContainer" parent="BG" unique_id=1727580139]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.24975133
-anchor_top = 0.28569454
-anchor_right = 0.81079495
-anchor_bottom = 0.6833029
-offset_left = 5.041687
-offset_top = 1.8703613
-offset_right = 5.041687
-offset_bottom = 1.8703613
-columns = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="TimeElapsed" type="Label" parent="BG/GridContainer" unique_id=1125086887]
-layout_mode = 2
-text = "TIME ELAPSED            "
-
-[node name="CompletionTime" type="Label" parent="BG/GridContainer" unique_id=622104558]
-layout_mode = 2
-text = "00:00:00"
-
-[node name="Attempts" type="Label" parent="BG/GridContainer" unique_id=230705367]
-layout_mode = 2
-text = "ATTEMPTS"
-
-[node name="Deaths" type="Label" parent="BG/GridContainer" unique_id=936380102]
-layout_mode = 2
-text = "0"
-
-[node name="Collectibles" type="Label" parent="BG/GridContainer" unique_id=1835081518]
-layout_mode = 2
-text = "COLLECTIBLES
-(IF ANY)"
-clip_text = true
-
-[node name="Collected" type="Label" parent="BG/GridContainer" unique_id=1795031449]
-layout_mode = 2
-text = "0 / 3"
-
 [node name="QuitMessage" type="RichTextLabel" parent="BG" unique_id=360511587]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.22676897
-anchor_top = 0.6591928
-anchor_right = 0.8235294
-anchor_bottom = 0.7841928
+anchor_left = 0.06820119
+anchor_top = 0.7518685
+anchor_right = 0.24040921
+anchor_bottom = 0.8768685
 grow_horizontal = 2
 grow_vertical = 0
 theme_override_font_sizes/normal_font_size = 28
 bbcode_enabled = true
-text = "[center]THANK YOU FOR PLAYING!"
+text = "[center]THANK YOU FOR VISITING!"
 fit_content = true
 metadata/_edit_use_anchors_ = true
 

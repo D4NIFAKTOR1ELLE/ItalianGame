@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://rjs2058epcc4"]
+
+[ext_resource type="Script" uid="uid://fqkyoxomue3g" path="res://enemies/enemy.gd" id="1_xkw1x"]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=52280843]
+script = ExtResource("1_xkw1x")

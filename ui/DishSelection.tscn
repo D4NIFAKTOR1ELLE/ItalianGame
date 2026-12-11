@@ -1,12 +1,11 @@
 [gd_scene format=3 uid="uid://dmpxnv63doyw1"]
 
-[ext_resource type="Script" uid="uid://b8r1u5mofr2w4" path="res://ui/script/start_screen.gd" id="1_flbq7"]
+[ext_resource type="Script" uid="uid://c0aav1ee4o6o0" path="res://ui/dish_selection.gd" id="1_lbsjb"]
 [ext_resource type="Theme" uid="uid://67pcyqoapf05" path="res://ui/theme/ui_default.tres" id="2_pttcu"]
 [ext_resource type="Texture2D" uid="uid://qqlhnyg7y22r" path="res://assets/img/paper_background.jpg" id="3_r11h1"]
-[ext_resource type="PackedScene" uid="uid://bk2a6c3bepdut" path="res://ui/components/DishButton.tscn" id="4_lbsjb"]
 
 [node name="DishSelection" type="CanvasLayer" unique_id=39087477]
-script = ExtResource("1_flbq7")
+script = ExtResource("1_lbsjb")
 
 [node name="BG" type="TextureRect" parent="." unique_id=1147661286]
 anchors_preset = -1
@@ -63,11 +62,9 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 metadata/_edit_use_anchors_ = true
 
-[node name="Button" parent="ScrollContainer/Container" unique_id=1137201081 instance=ExtResource("4_lbsjb")]
-layout_mode = 2
-
-[node name="Button2" parent="ScrollContainer/Container" unique_id=99375623 instance=ExtResource("4_lbsjb")]
-layout_mode = 2
-
-[node name="Button3" parent="ScrollContainer/Container" unique_id=144151830 instance=ExtResource("4_lbsjb")]
-layout_mode = 2
+[node name="EndGame" type="Button" parent="." unique_id=1209407672]
+offset_left = 840.0
+offset_top = 556.0
+offset_right = 1121.0
+offset_bottom = 626.0
+text = "END GAME"

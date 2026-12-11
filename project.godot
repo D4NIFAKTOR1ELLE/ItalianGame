@@ -30,6 +30,7 @@ window/stretch/aspect="expand"
 
 folder_colors={
 "res://assets/": "yellow",
+"res://enemies/": "red",
 "res://game/": "blue",
 "res://resources/": "green",
 "res://ui/": "purple"

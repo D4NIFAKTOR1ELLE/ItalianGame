@@ -3,6 +3,7 @@ extends Node
 var start_screen: PackedScene = preload("res://ui/StartScreen.tscn")
 var end_screen: PackedScene = preload("res://ui/EndScreen.tscn")
 var hand: PackedScene = preload("res://game/elements/Hand.tscn")
+var dish_button: PackedScene = preload("res://ui/components/DishButton.tscn")
 
 var dish_table: Dictionary = {
 	"half_onion": preload("res://resources/half_onion.tres"),

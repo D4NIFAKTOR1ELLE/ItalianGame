@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dpbnak1btj065"]
+
+[ext_resource type="Script" uid="uid://dni62fr6t7y1c" path="res://enemies/wasp.gd" id="1_sliqt"]
+
+[node name="Wasp" type="CharacterBody2D" unique_id=1128352205]
+script = ExtResource("1_sliqt")
+health = 10
+metadata/_custom_type_script = "uid://fqkyoxomue3g"
