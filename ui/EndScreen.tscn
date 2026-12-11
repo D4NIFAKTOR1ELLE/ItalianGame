@@ -2,11 +2,16 @@
 
 [ext_resource type="Script" uid="uid://cxq0btv3whq5q" path="res://ui/script/end_screen.gd" id="1_tkj42"]
 [ext_resource type="Theme" uid="uid://67pcyqoapf05" path="res://ui/theme/ui_default.tres" id="2_tkj42"]
+[ext_resource type="Texture2D" uid="uid://qqlhnyg7y22r" path="res://assets/img/paper_background.jpg" id="3_ys8tm"]
+
+[sub_resource type="Theme" id="Theme_ys8tm"]
+RichTextLabel/constants/line_separation = 10
+RichTextLabel/font_sizes/normal_font_size = 29
 
 [node name="EndScreen" type="CanvasLayer" unique_id=64261227]
 script = ExtResource("1_tkj42")
 
-[node name="BG" type="ColorRect" parent="." unique_id=748772896]
+[node name="BG" type="TextureRect" parent="." unique_id=1704702505]
 anchors_preset = -1
 anchor_left = -0.008680556
 anchor_top = -0.013888889
@@ -14,51 +19,79 @@ anchor_right = 1.0095487
 anchor_bottom = 1.0185186
 offset_bottom = -6.1035156e-05
 theme = ExtResource("2_tkj42")
-color = Color(0, 0, 0, 1)
+texture = ExtResource("3_ys8tm")
+expand_mode = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="Title" type="RichTextLabel" parent="BG" unique_id=1815335575]
-layout_mode = 1
+[node name="Panel" type="Panel" parent="." unique_id=1774532184]
+offset_left = 202.0
+offset_top = -24.0
+offset_right = 994.0
+offset_bottom = 672.0
+metadata/_edit_lock_ = true
+
+[node name="QuitMessage" type="RichTextLabel" parent="." unique_id=360511587]
 anchors_preset = -1
-anchor_left = 0.17902814
-anchor_top = 0.06576981
-anchor_right = 0.5524297
-anchor_bottom = 0.20926756
+anchor_left = 0.3810764
+anchor_top = 0.7330247
+anchor_right = 0.6901042
+anchor_bottom = 0.7824074
+offset_top = -3.0517578e-05
 grow_horizontal = 2
-theme_override_font_sizes/normal_font_size = 50
+grow_vertical = 0
+theme_override_font_sizes/normal_font_size = 23
 bbcode_enabled = true
+text = "THANK YOU FOR VISITING!"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Scroll" type="ScrollContainer" parent="." unique_id=1511497647]
+anchors_preset = -1
+anchor_left = 0.34114584
+anchor_top = 0.18518518
+anchor_right = 0.7144097
+anchor_bottom = 0.6265432
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = SubResource("Theme_ys8tm")
+metadata/_edit_use_anchors_ = true
+
+[node name="HBox" type="HBoxContainer" parent="Scroll" unique_id=455563124]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ScoreTally" type="RichTextLabel" parent="Scroll/HBox" unique_id=1711984558]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Price" type="RichTextLabel" parent="Scroll/HBox" unique_id=1115265412]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 2
+
+[node name="ReturnToStart" type="Button" parent="." unique_id=1617985796]
+anchors_preset = -1
+anchor_left = 0.36979166
+anchor_top = 0.8101852
+anchor_right = 0.7005208
+anchor_bottom = 0.9367284
+text = "RETURN TO START"
+metadata/_edit_use_anchors_ = true
+
+[node name="Title" type="Label" parent="." unique_id=425757772]
+anchors_preset = -1
+anchor_left = 0.18489583
+anchor_top = 0.016975308
+anchor_right = 0.5582974
+anchor_bottom = 0.16047306
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 44
 text = "YOUR TOTAL"
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="QuitMessage" type="RichTextLabel" parent="BG" unique_id=360511587]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.06820119
-anchor_top = 0.7518685
-anchor_right = 0.24040921
-anchor_bottom = 0.8768685
-grow_horizontal = 2
-grow_vertical = 0
-theme_override_font_sizes/normal_font_size = 28
-bbcode_enabled = true
-text = "[center]THANK YOU FOR VISITING!"
-fit_content = true
-metadata/_edit_use_anchors_ = true
-
-[node name="ReturnToStart" type="Button" parent="BG" unique_id=1617985796]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.39583334
-anchor_top = 0.7654321
-anchor_right = 0.6666667
-anchor_bottom = 0.8888889
-offset_left = 1.6875
-offset_top = -7.0740967
-offset_right = 1.6875
-offset_bottom = -7.0740967
-text = "RETURN TO START"
-metadata/_edit_use_anchors_ = true
-
-[connection signal="pressed" from="BG/ReturnToStart" to="." method="_on_return_to_start_pressed"]
+[connection signal="pressed" from="ReturnToStart" to="." method="_on_return_to_start_pressed"]
