@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://dshwtjm61irdv"]
+
+[ext_resource type="Script" uid="uid://dgj1vwnfutm77" path="res://game/session.gd" id="1_br7j3"]
+[ext_resource type="Texture2D" uid="uid://qqlhnyg7y22r" path="res://assets/img/paper_background.jpg" id="2_1bywp"]
+[ext_resource type="Texture2D" uid="uid://dh2etui81rrk7" path="res://assets/img/plate.jpg" id="2_ohiny"]
+
+[node name="Session" type="Node" unique_id=900972186]
+script = ExtResource("1_br7j3")
+
+[node name="Timer" type="Timer" parent="." unique_id=26383549]
+
+[node name="FoodPosition" type="Marker2D" parent="." unique_id=1296429831]
+position = Vector2(573, 345)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=378410966]
+
+[node name="PaperBackground" type="TextureRect" parent="CanvasLayer" unique_id=589646061]
+self_modulate = Color(1, 1, 0.8627451, 1)
+anchors_preset = -1
+anchor_left = -0.014756839
+anchor_top = -0.05864188
+anchor_right = 1.0533856
+anchor_bottom = 1.078318
+offset_right = 689.4999
+offset_bottom = 463.24994
+scale = Vector2(0.6408855, 0.61395836)
+texture = ExtResource("2_1bywp")
+metadata/_edit_use_anchors_ = true
+
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer" unique_id=560446464]
+anchors_preset = -1
+anchor_left = 0.072916664
+anchor_top = 0.083333336
+anchor_right = 0.9140625
+anchor_bottom = 0.10493827
+max_value = 120.0
+step = 1.0
+show_percentage = false
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=818779834]
+anchors_preset = -1
+anchor_left = 0.37868917
+anchor_top = 0.024691358
+anchor_right = 0.6059028
+anchor_bottom = 0.07407406
+offset_bottom = 2.0000076
+theme_override_colors/font_color = Color(1, 0.2901961, 0.27058825, 1)
+theme_override_font_sizes/font_size = 24
+text = "SESSION TIMEOUT"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Label2" type="Label" parent="CanvasLayer" unique_id=2028198633]
+anchors_preset = -1
+anchor_left = 0.38020834
+anchor_top = 0.11265432
+anchor_right = 0.60742193
+anchor_bottom = 0.16512346
+theme_override_colors/font_color = Color(1, 0.2901961, 0.27058825, 1)
+theme_override_font_sizes/font_size = 24
+text = "00:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1322742824]
+anchors_preset = -1
+anchor_left = 0.2855903
+anchor_top = 0.17901234
+anchor_right = 0.703125
+anchor_bottom = 0.9197531
+texture = ExtResource("2_ohiny")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

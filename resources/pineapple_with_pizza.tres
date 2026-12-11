@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://c1jms4sqc7amt"]
+
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_fiisg"]
+
+[resource]
+script = ExtResource("1_fiisg")
+difficulty = 4
+dish_name = "Pineapple with Pizza"
+description = "UGH"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

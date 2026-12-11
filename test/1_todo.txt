@@ -1,0 +1,9 @@
+TODO
+
+MAIN
+- Complete Session.TSCN and have functioning timeout
+- Session ProgressBar
+- MUSIC
+
+OPTIONAL
+- Running from cops minigame on failure/game over state

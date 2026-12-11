@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bpyhjseyq21qq"]
+
+[ext_resource type="Script" uid="uid://b8r1u5mofr2w4" path="res://ui/script/start_screen.gd" id="1_rte7b"]
+[ext_resource type="Theme" uid="uid://67pcyqoapf05" path="res://ui/theme/ui_default.tres" id="2_p5me2"]
+
+[node name="StartScreen" type="CanvasLayer" unique_id=39087477]
+script = ExtResource("1_rte7b")
+
+[node name="BG" type="ColorRect" parent="." unique_id=424286938]
+anchors_preset = -1
+anchor_left = -0.011284722
+anchor_top = -0.013888889
+anchor_right = 1.0095487
+anchor_bottom = 1.0231482
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_p5me2")
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="BG" unique_id=1575589423]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.16680637
+anchor_top = 0.19521046
+anchor_right = 0.87342834
+anchor_bottom = 0.3548621
+offset_bottom = 1.5258789e-05
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "ITALIAN GAME"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Options" type="VBoxContainer" parent="BG" unique_id=44366574]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.41666666
+anchor_top = 0.7592593
+anchor_right = 0.625
+anchor_bottom = 0.8765432
+offset_left = 3.0
+offset_top = -9.222229
+offset_right = 3.0
+offset_bottom = -9.222229
+metadata/_edit_use_anchors_ = true
+
+[node name="Start" type="Button" parent="BG/Options" unique_id=1857748556]
+layout_mode = 2
+size_flags_vertical = 3
+text = "START GAME"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1102416183]
+volume_db = -17.175
+autoplay = true
+
+[connection signal="pressed" from="BG/Options/Start" to="." method="_on_start_pressed"]

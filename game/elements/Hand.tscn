@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://clh3pq3tbxh5t"]
+
+[ext_resource type="Script" uid="uid://dbp7p5yovy4d7" path="res://game/elements/hand.gd" id="1_64ff6"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_5wg6f"]
+size = Vector2(200, 100)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
+radius = 81.00617
+
+[node name="Hand" type="CharacterBody2D" unique_id=1965835810]
+script = ExtResource("1_64ff6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=238444961]
+position = Vector2(0, 133.50002)
+scale = Vector2(1, 4.67)
+texture = SubResource("PlaceholderTexture2D_5wg6f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=248961926]
+shape = SubResource("CircleShape2D_bolyo")

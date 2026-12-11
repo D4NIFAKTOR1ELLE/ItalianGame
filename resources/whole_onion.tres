@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://ti4cdc1k1mmy"]
+
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_dajc8"]
+
+[resource]
+script = ExtResource("1_dajc8")
+difficulty = 2
+dish_name = "Whole Onion"
+description = "Stink"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"
