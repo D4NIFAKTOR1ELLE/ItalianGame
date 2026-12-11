@@ -6,15 +6,18 @@
 size = Vector2(200, 100)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
-radius = 81.00617
+radius = 94.04786
 
-[node name="Hand" type="CharacterBody2D" unique_id=1965835810]
+[node name="Hand" type="Area2D" unique_id=318480396]
+collision_layer = 0
 script = ExtResource("1_64ff6")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=238444961]
-position = Vector2(0, 133.50002)
-scale = Vector2(1, 4.67)
+[node name="Sprite" type="Sprite2D" parent="." unique_id=238444961]
+position = Vector2(0, 71)
+scale = Vector2(1, 3.4199996)
 texture = SubResource("PlaceholderTexture2D_5wg6f")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=248961926]
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=248961926]
 shape = SubResource("CircleShape2D_bolyo")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

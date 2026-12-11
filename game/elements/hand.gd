@@ -1,6 +1,11 @@
-extends CharacterBody2D
+extends Area2D
 
 class_name Hand
+
+@onready var sprite: Sprite2D = $Sprite
+@onready var collision: CollisionShape2D = $Collision
+
+var locked: bool = false
 
 func _physics_process(_delta: float) -> void:
 	global_position = get_global_mouse_position()
@@ -9,5 +14,23 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("left_click"):
 		slap()
 
+
+
 func slap() -> void:
+	if locked:
+		return
+	
+	locked = true
+
+	set_collision_mask_value(1, true)
+	
+	await get_tree().create_timer(0.5).timeout
+	
 	print("Slap")
+	
+	set_collision_mask_value(1, false)
+	locked = false
+
+func _on_body_entered(body: Node2D) -> void:
+	if body is Enemy:
+		print(body.name)
