@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b7b2h3b3xa01m"
-path="res://.godot/imported/Vegetable-Dum-Biryani-5.jpg-2d2c225093c56e91b284166277b4b3e9.ctex"
+uid="uid://xrgvnu4jwjhh"
+path="res://.godot/imported/Fish.png-cfc032f43b35a7eea28e3a163db4ce89.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/Vegetable-Dum-Biryani-5.jpg"
-dest_files=["res://.godot/imported/Vegetable-Dum-Biryani-5.jpg-2d2c225093c56e91b284166277b4b3e9.ctex"]
+source_file="res://resources/Images/Fish.png"
+dest_files=["res://.godot/imported/Fish.png-cfc032f43b35a7eea28e3a163db4ce89.ctex"]
 
 [params]
 

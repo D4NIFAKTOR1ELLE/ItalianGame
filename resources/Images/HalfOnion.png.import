@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bl6gihpchelnd"
-path="res://.godot/imported/chickpea-flour-breadsticks-overhead-hero.webp-eb4e7eea35edef94062ba9fb7381fb24.ctex"
+uid="uid://bipftbb8gntoy"
+path="res://.godot/imported/HalfOnion.png-cc2fe8f837b5f0a87e97cb6cd5f74532.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/chickpea-flour-breadsticks-overhead-hero.webp"
-dest_files=["res://.godot/imported/chickpea-flour-breadsticks-overhead-hero.webp-eb4e7eea35edef94062ba9fb7381fb24.ctex"]
+source_file="res://resources/Images/HalfOnion.png"
+dest_files=["res://.godot/imported/HalfOnion.png-cc2fe8f837b5f0a87e97cb6cd5f74532.ctex"]
 
 [params]
 

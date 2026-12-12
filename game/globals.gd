@@ -11,7 +11,12 @@ var hand: PackedScene = preload("res://game/elements/Hand.tscn")
 var dish_button: PackedScene = preload("res://ui/components/DishButton.tscn")
 
 var dish_table: Dictionary[String, String] = {
-	"half_onion": "res://resources/half_onion.tres",
+	"half_onion": "res://resources/ImgRef/1_Star/HalfOnion.tres",
+	"boot": "res://resources/ImgRef/1_Star/Boot.tres",
+	"aspic": "res://resources/ImgRef/1_Star/Aspic.tres",
+	"burnt_toast": "res://resources/ImgRef/1_Star/BurntToast.tres",
+	"sprinkle_fish": "res://resources/ImgRef/1_Star/SprinkleFish.tres",
+	
 	"breadsticks": "res://resources/breadsticks.tres",
 	"whole_onion": "res://resources/whole_onion.tres",
 	"tiramisu": "res://resources/tiramisu.tres",

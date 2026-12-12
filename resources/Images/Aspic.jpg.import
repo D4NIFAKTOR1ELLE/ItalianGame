@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvu8tca41pwuq"
-path="res://.godot/imported/cevapi-bosnisk-strid-historie.jpg-fd2c5606e010f41964b6f69302652ffe.ctex"
+uid="uid://vwf488tmmce3"
+path="res://.godot/imported/Aspic.jpg-62c0fba21e817edf769cf9c832fb03e1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/cevapi-bosnisk-strid-historie.jpg"
-dest_files=["res://.godot/imported/cevapi-bosnisk-strid-historie.jpg-fd2c5606e010f41964b6f69302652ffe.ctex"]
+source_file="res://resources/Images/Aspic.jpg"
+dest_files=["res://.godot/imported/Aspic.jpg-62c0fba21e817edf769cf9c832fb03e1.ctex"]
 
 [params]
 
