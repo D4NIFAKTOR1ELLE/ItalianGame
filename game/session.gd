@@ -2,35 +2,103 @@ extends Node
 
 class_name Session
 
-@onready var progress_bar: ProgressBar = $UI/ProgressBar
-@onready var timer: Timer = $Timer
-@onready var timer_label: Label = $UI/TimeLabel
 @export var session_time: float = 90.0
 
+@onready var progress_bar: ProgressBar = $UI/ProgressBar
+@onready var session_end_timer: Timer = $SessionEndTimer
+@onready var spawn_timer: Timer = $SpawnTimer
+@onready var timer_label: Label = $UI/TimeLabel
+@onready var paper_background: TextureRect = $UI/PaperBackground
+@onready var food: TextureRect = $Food
+@onready var enemy_root: Node = $Enemies
+
 var dish_resource: DishRes
+var base_rect: Rect2
+var sides: Array[Vector2] = []
+var enemies: Array[PackedScene] = []
 
 func session_start() -> void:
-	timer.wait_time = session_time
-	timer.start()
+	session_end_timer.wait_time = session_time
+	add_spawn_roster()
+	food.texture = dish_resource.image
+	#Max difficulty would be every half sec, min difficulty is 2.5
+	spawn_timer.wait_time = (6 - dish_resource.difficulty) / 0.5
+	
+	session_end_timer.start()
+	spawn_timer.start()
 
 func session_finish() -> void:
-	timer.stop()
+	session_end_timer.stop()
 	Game.leave_session()
 
+func create_spawn_field() -> void:
+	Rect2(paper_background.position, paper_background.size).grow(20)
+	
+	sides = [
+		#Left
+		Vector2(base_rect.position.x, base_rect.end.y),
+		#Top
+		Vector2(base_rect.position.x, base_rect.end.x),
+		#Right
+		Vector2(base_rect.end.x, base_rect.end.y),
+		#Bottom
+		Vector2(base_rect.position.y, base_rect.end.x)
+	]
+
+func add_spawn_roster() -> void:
+	enemies.append(load(Globals.enemy_table.get("ant")))
+	enemies.append(load(Globals.enemy_table.get("wasp")))
+	
+	if dish_resource.difficulty > 1:
+		enemies.append(load(Globals.enemy_table.get("slug")))
+	
+	if dish_resource.difficulty > 2:
+		enemies.append(load(Globals.enemy_table.get("tourist")))
+	
+	if dish_resource.difficulty > 3:
+		enemies.append(load(Globals.enemy_table.get("italian")))
+
+func spawn_enemy() -> void:
+	var new_enemy: Enemy = enemies.pick_random().instantiate()
+	new_enemy.global_position = pull_random_point()
+	
+	enemy_root.add_child(new_enemy)
+	spawn_timer.start()
+
+func pull_random_point() -> Vector2:
+	var random_side: Vector2 = sides[randi_range(0, 3)]
+	var random_point: Vector2 = random_side.lerp(random_side, randf())
+	
+	return random_point
+
 func game_over() -> void:
-	timer.stop()
+	spawn_timer.stop()
+	session_end_timer.stop()
 	Game.game_over()
 
 func _process(_delta: float) -> void:
-	timer_label.set_text(_format_seconds(timer.time_left))
-	progress_bar.value = timer.time_left
+	timer_label.set_text(_format_seconds(session_end_timer.time_left))
+	progress_bar.value = session_end_timer.time_left
 
 func _format_seconds(time: float) -> String:
-	var minutes := time / 60
-	var seconds := fmod(time, 60)
+	var minutes: float = time / 60
+	var seconds: float = fmod(time, 60)
 
 	return "%02d:%02d" % [minutes, seconds]
 
 func _on_timer_timeout() -> void:
+	spawn_timer.stop()
+	
+	for enemy: Enemy in enemy_root.get_children():
+		enemy.die()
+
+	session_end_timer.stop()
 	Game.dishes_completed.append(dish_resource)
 	session_finish()
+
+func _on_spawn_timer_timeout() -> void:
+	spawn_enemy()
+
+func _on_food_body_entered(body: Node2D) -> void:
+	if body is Enemy:
+		body.stop()

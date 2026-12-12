@@ -7,6 +7,13 @@ class_name Enemy
 @export var Acceleration: float = 400
 @export var Friction: float = 8.5
 
+#Inflict X damage on the food
+@export var food_damage_inflicted: int = 2
+#Every X seconds
+@export var damage_frequency: float = 2.0
+
+@onready var sprite: AnimatedSprite2D = $Sprite
+
 func _ready() -> void:
 	pass
 
@@ -18,3 +25,24 @@ func _physics_process(delta: float) -> void:
 	
 	var velocity_weight_y: float = 1.0 - exp( -(Acceleration if input.y else Friction) * delta) 
 	velocity.x = lerp(velocity.y, input.y * Max_speed, velocity_weight_y)
+
+func take_damage(damage: int) -> void:
+	Health = Health - damage
+	
+	if Health <= 0:
+		die()
+
+func die() -> void:
+	#Invulnerability to further hits
+	set_collision_mask_value(1, false)
+	#DIsables movement
+	set_physics_process(false)
+	
+	sprite.play("Dead")
+
+func inflict_damage() -> void:
+	pass
+
+#What does the enemy do when it reaches the food plate?
+func stop() -> void:
+	pass

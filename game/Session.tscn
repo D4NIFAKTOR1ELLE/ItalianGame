@@ -2,10 +2,37 @@
 
 [ext_resource type="Script" uid="uid://dgj1vwnfutm77" path="res://game/session.gd" id="1_br7j3"]
 [ext_resource type="Texture2D" uid="uid://qqlhnyg7y22r" path="res://assets/img/paper_background.jpg" id="2_1bywp"]
-[ext_resource type="Texture2D" uid="uid://dh2etui81rrk7" path="res://assets/img/plate.jpg" id="2_ohiny"]
+[ext_resource type="Texture2D" uid="uid://t1rwmr11njqx" path="res://assets/img/plate.png" id="3_1bywp"]
+[ext_resource type="Texture2D" uid="uid://04p4wgy6ooxq" path="res://assets/img/dishes/lasagna.png" id="4_jnpqr"]
 
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_bolyo"]
-size = Vector2(350, 350)
+[sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
+radius = 201.4274
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bolyo"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"AlmostEaten",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Eaten",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"HalfEaten",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": 0,
+"name": &"Normal",
+"speed": 5.0
+}]
 
 [node name="Session" type="Node" unique_id=900972186]
 script = ExtResource("1_br7j3")
@@ -17,16 +44,15 @@ layer = -2
 [node name="PaperBackground" type="TextureRect" parent="UI" unique_id=589646061]
 self_modulate = Color(1, 1, 0.8627451, 1)
 anchors_preset = -1
-anchor_left = -0.014756839
-anchor_top = -0.05864188
-anchor_right = 1.0533856
-anchor_bottom = 1.078318
-offset_left = 14.999877
-offset_top = 6.999939
-offset_right = 704.49976
-offset_bottom = 470.24994
+anchor_left = -0.0017361119
+anchor_top = -0.0046296357
+anchor_right = 1.0043403
+anchor_bottom = 1.007716
+offset_right = 649.4354
+offset_bottom = 412.47638
 scale = Vector2(0.6408855, 0.61395836)
 texture = ExtResource("2_1bywp")
+expand_mode = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="ProgressBar" type="ProgressBar" parent="UI" unique_id=560446464]
@@ -34,7 +60,7 @@ anchors_preset = -1
 anchor_left = 0.072916664
 anchor_top = 0.083333336
 anchor_right = 0.9140625
-anchor_bottom = 0.10493827
+anchor_bottom = 0.097222224
 max_value = 90.0
 step = 0.1
 show_percentage = false
@@ -56,38 +82,52 @@ metadata/_edit_use_anchors_ = true
 
 [node name="TimeLabel" type="Label" parent="UI" unique_id=2028198633]
 anchors_preset = -1
-anchor_left = 0.38020834
-anchor_top = 0.11265432
-anchor_right = 0.60742193
-anchor_bottom = 0.16512346
+anchor_left = 0.3793403
+anchor_top = 0.094135806
+anchor_right = 0.60655385
+anchor_bottom = 0.1712963
 theme_override_colors/font_color = Color(1, 0.2901961, 0.27058825, 1)
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 36
 text = "00:00"
 horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="UI" unique_id=1322742824]
+self_modulate = Color(1.1730844, 1.1730844, 1.1730844, 1)
 anchors_preset = -1
 anchor_left = 0.2855903
 anchor_top = 0.17901234
 anchor_right = 0.703125
 anchor_bottom = 0.9197531
-texture = ExtResource("2_ohiny")
+texture = ExtResource("3_1bywp")
 expand_mode = 1
 stretch_mode = 5
 metadata/_edit_use_anchors_ = true
-metadata/_edit_lock_ = true
 
-[node name="Timer" type="Timer" parent="." unique_id=26383549]
+[node name="SessionEndTimer" type="Timer" parent="." unique_id=26383549]
 wait_time = 90.0
 
-[node name="FoodPosition" type="Marker2D" parent="." unique_id=1296429831]
-position = Vector2(573, 345)
-metadata/_edit_lock_ = true
+[node name="SpawnTimer" type="Timer" parent="." unique_id=762643601]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=8726110]
-position = Vector2(573, 345)
-texture = SubResource("PlaceholderTexture2D_bolyo")
+[node name="Food" type="Area2D" parent="." unique_id=391424620]
 
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[node name="Sprite" type="Sprite2D" parent="Food" unique_id=368235743]
+position = Vector2(572, 347)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("4_jnpqr")
+
+[node name="Collision" type="CollisionShape2D" parent="Food" unique_id=924302940]
+position = Vector2(569, 357)
+shape = SubResource("CircleShape2D_bolyo")
+
+[node name="Mask" type="AnimatedSprite2D" parent="." unique_id=222691110]
+position = Vector2(568, 357)
+sprite_frames = SubResource("SpriteFrames_bolyo")
+animation = &"Eaten"
+
+[node name="Enemies" type="Node" parent="." unique_id=264956594]
+
+[connection signal="timeout" from="SessionEndTimer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="SpawnTimer" to="." method="_on_spawn_timer_timeout"]
+[connection signal="body_entered" from="Food" to="." method="_on_food_body_entered"]

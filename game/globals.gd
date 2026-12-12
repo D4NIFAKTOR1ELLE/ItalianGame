@@ -19,3 +19,11 @@ var dish_table: Dictionary[String, String] = {
 	"pineapple_with_pizza": "res://resources/pineapple_with_pizza.tres",
 	"pasta_with_strawberries": "res://resources/pasta_with_strawberries.tres",
 }
+
+var enemy_table: Dictionary[String, String] = {
+	"ant": "res://enemies/Ant.tscn",
+	"wasp": "res://enemies/Wasp.tscn",
+	"tourist": "",
+	"italian": "",
+	"slug": ""
+}

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhk0fhrb1ikmk"
-path="res://.godot/imported/23600-worlds-best-lasagna-DDMFS-step-12-1164-f66803089cf547bf8470f06943bdc8c4.jpg-c1ff0a4892a0533676886af9ac4433df.ctex"
+uid="uid://bbxh2xuqgtsun"
+path="res://.godot/imported/cake.png-a95614015137b748b5bc558e442d1d8a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/23600-worlds-best-lasagna-DDMFS-step-12-1164-f66803089cf547bf8470f06943bdc8c4.jpg"
-dest_files=["res://.godot/imported/23600-worlds-best-lasagna-DDMFS-step-12-1164-f66803089cf547bf8470f06943bdc8c4.jpg-c1ff0a4892a0533676886af9ac4433df.ctex"]
+source_file="res://assets/img/dishes/cake.png"
+dest_files=["res://.godot/imported/cake.png-a95614015137b748b5bc558e442d1d8a.ctex"]
 
 [params]
 

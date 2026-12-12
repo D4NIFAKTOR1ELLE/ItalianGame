@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cj4jdkloxbrdn"
-path="res://.godot/imported/Screenshot 2026-12-11 213325.png-543379934eea003f74a2a47c82e04900.ctex"
+uid="uid://cgqbpqmjvbden"
+path="res://.godot/imported/whole_onion.png-b8e7a8b6186a08ee5b56e38eb547453f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/img/Screenshot 2026-12-11 213325.png"
-dest_files=["res://.godot/imported/Screenshot 2026-12-11 213325.png-543379934eea003f74a2a47c82e04900.ctex"]
+source_file="res://assets/img/dishes/whole_onion.png"
+dest_files=["res://.godot/imported/whole_onion.png-b8e7a8b6186a08ee5b56e38eb547453f.ctex"]
 
 [params]
 

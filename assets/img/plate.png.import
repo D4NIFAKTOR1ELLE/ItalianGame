@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmmx6sv4jc1gx"
-valid=false
+uid="uid://t1rwmr11njqx"
+path="res://.godot/imported/plate.png-c026a368b5c7a4275a6c131f6d341128.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
-source_file="res://assets/img/single-whole-golden-onion-with-its-papery-skin-intact-isolated-against-black-background_84443-58936.jpg"
+source_file="res://assets/img/plate.png"
+dest_files=["res://.godot/imported/plate.png-c026a368b5c7a4275a6c131f6d341128.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://u35ienmapcko"
-path="res://.godot/imported/Screenshot 2026-12-11 213227.png-80204806d012a931a82fc3657017ecbf.ctex"
+uid="uid://04p4wgy6ooxq"
+path="res://.godot/imported/lasagna.png-1eb954f6facb8a6cdafda960d5a19cce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/img/Screenshot 2026-12-11 213227.png"
-dest_files=["res://.godot/imported/Screenshot 2026-12-11 213227.png-80204806d012a931a82fc3657017ecbf.ctex"]
+source_file="res://assets/img/dishes/lasagna.png"
+dest_files=["res://.godot/imported/lasagna.png-1eb954f6facb8a6cdafda960d5a19cce.ctex"]
 
 [params]
 
