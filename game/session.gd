@@ -84,9 +84,18 @@ func pull_random_point() -> Vector2:
 	return random_point
 
 func game_over() -> void:
+	await get_tree().create_timer(5).timeout
 	spawn_timer.stop()
 	session_end_timer.stop()
+	enemy_root.process_mode= Node.PROCESS_MODE_DISABLED
 	Game.game_over()
+
+func final_screen() -> void:
+	await get_tree().create_timer(5).timeout
+	spawn_timer.stop()
+	session_end_timer.stop()
+	enemy_root.process_mode= Node.PROCESS_MODE_DISABLED
+	Game.final_screen()
 
 func _process(_delta: float) -> void:
 	timer_label.set_text(_format_seconds(session_end_timer.time_left))

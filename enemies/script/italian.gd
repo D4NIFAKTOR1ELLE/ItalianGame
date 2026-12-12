@@ -26,7 +26,7 @@ func init() -> void:
 	else:
 		global_position = right_side
 	
-	target_position = (Game.session.food_center - global_position).normalized()
+	target_position = Game.session.food_center
 	$Collision.shape.size = sprite.sprite_frames.get_frame_texture("Idle", 0).get_size()
 
 func attack() -> void:
@@ -44,13 +44,13 @@ func attack() -> void:
 	retract()
 
 func extend() -> void:
-	target_position = (Game.session.food_center - global_position).normalized()
+	target_position = Game.session.food_center
 
 func retract() -> void:
 	if coming_from_right:
-		target_position = (global_position - right_side).normalized()
+		target_position = right_side
 	else:
-		target_position = (global_position - left_side).normalized()
+		target_position = left_side
 
 func take_damage(damage: int) -> void:
 	set_physics_process(false)
@@ -65,7 +65,18 @@ func take_damage(damage: int) -> void:
 	retract()
 
 func _physics_process(_delta: float) -> void:
-	velocity = target_position * Max_speed
+	var direction = global_position.direction_to(target_position)
+	
+	if global_position.distance_to(target_position) <= 20:
+		global_position = (target_position + Vector2(20, 0))
+		velocity = Vector2.ZERO
+		sprite.play("PickUp")
+		
+		await get_tree().create_timer(2).timeout
+		
+		sprite.play("Idle")
+		
+	velocity = direction * Max_speed
 	move_and_slide()
 
 func die() -> void:

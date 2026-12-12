@@ -7,6 +7,7 @@ class_name Hand
 
 var locked: bool = false
 
+
 func _physics_process(_delta: float) -> void:
 	global_position = get_global_mouse_position()
 

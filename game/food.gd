@@ -5,12 +5,12 @@ class_name Food
 @onready var mask: AnimatedSprite2D = $Mask
 @onready var sprite: Sprite2D = $Mask/Sprite
 
-var dish_health: int = 50
+var dish_health: int = 80
 var quarter_size: float = 12.5
 
 func init() -> void:
 	Game.session.food_center = global_position
-	dish_health = (10 - Game.session.dish_resource.difficulty) * 10
+	#dish_health = (10 - Game.session.dish_resource.difficulty) * 10
 	quarter_size = float(dish_health) / 4
 	mask.play("Normal")
 
