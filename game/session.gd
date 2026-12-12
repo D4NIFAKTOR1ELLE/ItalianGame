@@ -26,7 +26,7 @@ func session_start() -> void:
 	food.sprite.texture = dish_resource.image
 	food.init()
 	#Max difficulty would be every half sec, min difficulty is 2.5
-	spawn_timer.wait_time = (6 - dish_resource.difficulty) / 0.5
+	spawn_timer.wait_time = (6 - dish_resource.difficulty) / 1
 	
 	session_end_timer.start()
 	spawn_timer.start()
@@ -39,14 +39,17 @@ func create_spawn_field() -> void:
 	base_rect = Rect2(paper_background.position, paper_background.size)
 	
 	sides = [
-		#Left
-		Vector2(base_rect.position.x, base_rect.end.y),
-		#Top
-		Vector2(base_rect.position.x, base_rect.end.x),
-		#Right
+		# Top-left
+		Vector2(base_rect.position.x, base_rect.position.y),
+		
+		# Top-right
+		Vector2(base_rect.end.x, base_rect.position.y),
+
+		# Bottom-right
 		Vector2(base_rect.end.x, base_rect.end.y),
-		#Bottom
-		Vector2(base_rect.position.y, base_rect.end.x)
+
+		# Bottom-left
+		Vector2(base_rect.position.x, base_rect.end.y)
 	]
 
 func add_spawn_roster() -> void:
@@ -73,8 +76,8 @@ func spawn_enemy() -> void:
 	spawn_timer.start()
 
 func pull_random_point() -> Vector2:
-	var random_side: Vector2 = sides[randi_range(0, 3)]
-	var random_point: Vector2 = random_side.lerp(random_side, randf())
+	var random_side: int = randi_range(0, 3)
+	var random_point: Vector2 = sides[random_side].lerp(sides[(random_side + 1) % 4],randf())
 	
 	print(random_point)
 	return random_point
