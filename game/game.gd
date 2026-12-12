@@ -30,7 +30,7 @@ func leave_session() -> void:
 	add_child(dish_selection)
 
 func game_over() -> void:
-	var game_over_screen = Globals.game_over_screen.instantiate()
+	var game_over_screen = Globals.game_over.instantiate()
 	add_child(game_over_screen)
 	teardown()
 

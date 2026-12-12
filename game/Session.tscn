@@ -42,21 +42,20 @@ script = ExtResource("1_br7j3")
 layer = -2
 
 [node name="Parallax2D" type="Parallax2D" parent="UI" unique_id=1995758502]
-repeat_size = Vector2(1813, 1068)
+z_index = -1
+repeat_size = Vector2(1159, 657)
 autoscroll = Vector2(50, 50)
 repeat_times = 4
 
 [node name="PaperBackground" type="TextureRect" parent="UI/Parallax2D" unique_id=589646061]
 self_modulate = Color(1, 1, 0.8627451, 1)
 anchors_preset = -1
-anchor_left = -0.0017361119
-anchor_top = -0.0046296357
-anchor_right = 1.0043403
-anchor_bottom = 1.007716
-offset_right = 1813.0
-offset_bottom = 1068.0
+offset_right = 1159.0
+offset_bottom = 657.0
+mouse_filter = 2
 texture = ExtResource("2_xfn38")
 expand_mode = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="ProgressBar" type="ProgressBar" parent="UI" unique_id=560446464]
 anchors_preset = -1
@@ -64,6 +63,7 @@ anchor_left = 0.072916664
 anchor_top = 0.083333336
 anchor_right = 0.9140625
 anchor_bottom = 0.097222224
+mouse_filter = 2
 max_value = 90.0
 step = 0.1
 show_percentage = false
@@ -103,6 +103,7 @@ anchor_left = 0.2855903
 anchor_top = 0.17901234
 anchor_right = 0.703125
 anchor_bottom = 0.9197531
+mouse_filter = 2
 texture = ExtResource("3_1bywp")
 expand_mode = 1
 stretch_mode = 5
@@ -110,11 +111,14 @@ metadata/_edit_use_anchors_ = true
 
 [node name="SessionEndTimer" type="Timer" parent="." unique_id=26383549]
 wait_time = 90.0
+one_shot = true
 
 [node name="SpawnTimer" type="Timer" parent="." unique_id=762643601]
 
 [node name="Food" type="Area2D" parent="." unique_id=391424620]
 position = Vector2(569, 357)
+collision_layer = 2
+priority = -1
 script = ExtResource("4_xfn38")
 
 [node name="Collision" type="CollisionShape2D" parent="Food" unique_id=924302940]
@@ -131,7 +135,8 @@ position = Vector2(568, 357)
 sprite_frames = SubResource("SpriteFrames_bolyo")
 animation = &"Eaten"
 
-[node name="Enemies" type="Node" parent="." unique_id=264956594]
+[node name="Enemies" type="Node2D" parent="." unique_id=125145056]
+z_index = 2
 
 [connection signal="timeout" from="SessionEndTimer" to="." method="_on_timer_timeout"]
 [connection signal="timeout" from="SpawnTimer" to="." method="spawn_enemy"]

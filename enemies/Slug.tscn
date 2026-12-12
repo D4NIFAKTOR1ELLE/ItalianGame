@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bt3pjpxe71wcn"]
+
+[ext_resource type="Script" uid="uid://bxqh5kn0lu1yv" path="res://enemies/script/slug.gd" id="1_cvako"]
+[ext_resource type="Texture2D" uid="uid://bsj5xtl1ay3si" path="res://assets/img/enemies/ant.png" id="2_f5d18"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
+radius = 17.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3pvo"]
+atlas = ExtResource("2_f5d18")
+region = Rect2(164, 0, 82, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cuyen"]
+atlas = ExtResource("2_f5d18")
+region = Rect2(0, 0, 82, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_33kmm"]
+atlas = ExtResource("2_f5d18")
+region = Rect2(82, 0, 82, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bolyo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n3pvo")
+}],
+"loop": 0,
+"name": &"Dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cuyen")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_33kmm")
+}],
+"loop": 1,
+"name": &"Default",
+"speed": 3.0
+}]
+
+[node name="Slug" type="CharacterBody2D" unique_id=973946234]
+z_index = 2
+collision_mask = 2
+motion_mode = 1
+script = ExtResource("1_cvako")
+metadata/_custom_type_script = "uid://fqkyoxomue3g"
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=57748329]
+shape = SubResource("CircleShape2D_bolyo")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1913692907]
+self_modulate = Color(0.44, 0.44, 0.44, 1)
+sprite_frames = SubResource("SpriteFrames_bolyo")
+animation = &"Default"
+autoplay = "Default"
+
+[node name="AttackTimer" type="Timer" parent="." unique_id=1006275925]
+wait_time = 2.0
+
+[connection signal="timeout" from="AttackTimer" to="." method="_on_attack_timer_timeout"]

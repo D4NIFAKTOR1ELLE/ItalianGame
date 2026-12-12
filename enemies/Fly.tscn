@@ -1,9 +1,64 @@
 [gd_scene format=3 uid="uid://13uye4ekrnka"]
 
-[ext_resource type="Script" uid="uid://dni62fr6t7y1c" path="res://enemies/wasp.gd" id="1_3nq01"]
+[ext_resource type="Script" uid="uid://c7k0647k64qn2" path="res://enemies/script/fly.gd" id="1_3nq01"]
+[ext_resource type="Texture2D" uid="uid://bfefljbg8dnpc" path="res://assets/img/enemies/fly.png" id="2_hqc3k"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
+radius = 39.20459
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lbham"]
+atlas = ExtResource("2_hqc3k")
+region = Rect2(240, 0, 120, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qsicx"]
+atlas = ExtResource("2_hqc3k")
+region = Rect2(0, 0, 120, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cxpyb"]
+atlas = ExtResource("2_hqc3k")
+region = Rect2(120, 0, 120, 120)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bolyo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lbham")
+}],
+"loop": 0,
+"name": &"Dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qsicx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cxpyb")
+}],
+"loop": 1,
+"name": &"Default",
+"speed": 7.0
+}]
 
 [node name="Fly" type="CharacterBody2D" unique_id=1128352205]
+collision_mask = 2
+motion_mode = 1
 script = ExtResource("1_3nq01")
+Max_speed = 180.0
+food_damage_inflicted = 5
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
 
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=225026558]
+shape = SubResource("CircleShape2D_bolyo")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=99894615]
+sprite_frames = SubResource("SpriteFrames_bolyo")
+animation = &"Default"
+autoplay = "Default"
+frame = 1
+frame_progress = 0.64128494
+
 [node name="FlightTimer" type="Timer" parent="." unique_id=72826388]
+autostart = true
+
+[connection signal="timeout" from="FlightTimer" to="." method="_on_flight_timer_timeout"]

@@ -31,6 +31,16 @@ func slap() -> void:
 	locked = false
 	sprite.play("Idle")
 
+func stun() -> void:
+	sprite.self_modulate = Color.GRAY
+	
+	set_physics_process(false)
+	
+	await get_tree().create_timer(3).timeout
+	
+	sprite.self_modulate = Color.WHITE
+	set_physics_process(true)
+
 func _on_body_entered(body: Node2D) -> void:
 	if body is Enemy:
 		body.take_damage(10)

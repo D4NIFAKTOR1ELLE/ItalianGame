@@ -1,8 +1,75 @@
 [gd_scene format=3 uid="uid://dpbnak1btj065"]
 
-[ext_resource type="Script" uid="uid://dni62fr6t7y1c" path="res://enemies/wasp.gd" id="1_sliqt"]
+[ext_resource type="Script" uid="uid://dni62fr6t7y1c" path="res://enemies/script/wasp.gd" id="1_sliqt"]
+[ext_resource type="Texture2D" uid="uid://61xu21mb67if" path="res://assets/img/enemies/wasp.png" id="2_wylyg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
+radius = 45.01111
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_746jc"]
+atlas = ExtResource("2_wylyg")
+region = Rect2(130, 130, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nrssv"]
+atlas = ExtResource("2_wylyg")
+region = Rect2(0, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_inih8"]
+atlas = ExtResource("2_wylyg")
+region = Rect2(130, 0, 130, 130)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1lgqk"]
+atlas = ExtResource("2_wylyg")
+region = Rect2(0, 130, 130, 130)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bolyo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_746jc")
+}],
+"loop": 0,
+"name": &"Dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nrssv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_inih8")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1lgqk")
+}],
+"loop": 0,
+"name": &"Sting",
+"speed": 5.0
+}]
 
 [node name="Wasp" type="CharacterBody2D" unique_id=1128352205]
+collision_mask = 2
+motion_mode = 1
 script = ExtResource("1_sliqt")
-health = 10
+movement_length = 0.5
+Health = 20
+Max_speed = 280.0
+food_damage_inflicted = 3
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=264754408]
+shape = SubResource("CircleShape2D_bolyo")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1956391007]
+sprite_frames = SubResource("SpriteFrames_bolyo")
+animation = &"Idle"
+
+[node name="FlightTimer" type="Timer" parent="." unique_id=1372112980]
+autostart = true
+
+[connection signal="timeout" from="FlightTimer" to="." method="_on_flight_timer_timeout"]

@@ -13,7 +13,8 @@ class_name Enemy
 @export var damage_frequency: float = 2.0
 
 @onready var sprite: AnimatedSprite2D = $Sprite
-@onready var attack_timer: Timer = $AttackTimer
+
+var dying: bool = false
 
 func init() -> void:
 	pass
@@ -33,9 +34,13 @@ func take_damage(damage: int) -> void:
 	if Health <= 0:
 		die()
 
-func die() -> void:
+func death_anim() -> void:
+	if dying:
+		return
+	
+	dying = true
+
 	#Invulnerability to further hits
-	attack_timer.stop()
 	set_collision_mask_value(1, false)
 	#DIsables movement
 	set_physics_process(false)
@@ -44,6 +49,9 @@ func die() -> void:
 	
 	await get_tree().create_timer(1).timeout
 	queue_free()
+
+func die() -> void:
+	death_anim()
 
 func inflict_damage() -> void:
 	Game.session.food.take_damage(food_damage_inflicted)

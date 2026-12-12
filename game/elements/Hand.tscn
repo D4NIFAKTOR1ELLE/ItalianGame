@@ -31,10 +31,10 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
-radius = 56.229935
+radius = 74.03546
 
 [node name="Hand" type="Area2D" unique_id=318480396]
-z_index = 3
+z_index = 7
 scale = Vector2(1.2, 1.2)
 collision_layer = 0
 script = ExtResource("1_64ff6")
@@ -45,6 +45,7 @@ sprite_frames = SubResource("SpriteFrames_bolyo")
 animation = &"Slap"
 
 [node name="Collision" type="CollisionShape2D" parent="." unique_id=248961926]
+position = Vector2(1.6666666, -16.666666)
 shape = SubResource("CircleShape2D_bolyo")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

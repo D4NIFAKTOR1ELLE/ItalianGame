@@ -1,5 +1,7 @@
 extends Enemy
 
+@onready var attack_timer: Timer = $AttackTimer
+
 var target_position: Vector2 = Vector2()
 
 func init() -> void:
@@ -13,3 +15,7 @@ func stop() -> void:
 func _physics_process(_delta: float) -> void:
 	velocity = target_position * Max_speed
 	move_and_slide()
+
+func die() -> void:
+	attack_timer.stop()
+	death_anim()

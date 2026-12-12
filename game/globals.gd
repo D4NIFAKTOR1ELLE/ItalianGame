@@ -28,7 +28,8 @@ var dish_table: Dictionary[String, String] = {
 var enemy_table: Dictionary[String, String] = {
 	"ant": "res://enemies/Ant.tscn",
 	"wasp": "res://enemies/Wasp.tscn",
-	"tourist": "",
-	"italian": "",
-	"slug": ""
+	"fly": "res://enemies/Fly.tscn",
+	"tourist": "res://enemies/Tourist.tscn",
+	"italian": "res://enemies/Italian.tscn",
+	"slug": "res://enemies/Slug.tscn"
 }

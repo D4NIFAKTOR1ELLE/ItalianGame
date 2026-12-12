@@ -36,7 +36,7 @@ func session_finish() -> void:
 	Game.leave_session()
 
 func create_spawn_field() -> void:
-	base_rect = Rect2(paper_background.position, paper_background.size).grow(20)
+	base_rect = Rect2(paper_background.position, paper_background.size)
 	
 	sides = [
 		#Left
@@ -51,14 +51,15 @@ func create_spawn_field() -> void:
 
 func add_spawn_roster() -> void:
 	enemies.append(load(Globals.enemy_table.get("ant")))
-	#enemies.append(load(Globals.enemy_table.get("wasp")))
-	#
-	#if dish_resource.difficulty > 1:
-		#enemies.append(load(Globals.enemy_table.get("slug")))
-	#
+	enemies.append(load(Globals.enemy_table.get("fly")))
+	
+	if dish_resource.difficulty > 1:
+		enemies.append(load(Globals.enemy_table.get("wasp")))
+	
 	#if dish_resource.difficulty > 2:
 		#enemies.append(load(Globals.enemy_table.get("tourist")))
-	#
+		#enemies.append(load(Globals.enemy_table.get("slug")))
+	
 	#if dish_resource.difficulty > 3:
 		#enemies.append(load(Globals.enemy_table.get("italian")))
 
@@ -75,6 +76,7 @@ func pull_random_point() -> Vector2:
 	var random_side: Vector2 = sides[randi_range(0, 3)]
 	var random_point: Vector2 = random_side.lerp(random_side, randf())
 	
+	print(random_point)
 	return random_point
 
 func game_over() -> void:
