@@ -5,6 +5,7 @@ MAIN
 - MUSIC
 - Sprinkle Fish description
 - Tortellini description
+- Chicken Tagine description
 
 OPTIONAL
 - Running from cops minigame on failure/game over state
