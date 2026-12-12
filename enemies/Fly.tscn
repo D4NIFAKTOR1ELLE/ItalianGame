@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://13uye4ekrnka"]
+
+[ext_resource type="Script" uid="uid://dni62fr6t7y1c" path="res://enemies/wasp.gd" id="1_3nq01"]
+
+[node name="Fly" type="CharacterBody2D" unique_id=1128352205]
+script = ExtResource("1_3nq01")
+metadata/_custom_type_script = "uid://fqkyoxomue3g"
+
+[node name="FlightTimer" type="Timer" parent="." unique_id=72826388]

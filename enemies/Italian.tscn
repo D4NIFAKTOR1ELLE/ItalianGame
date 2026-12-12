@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cvmdei3pfl7io"]
 
-[ext_resource type="Script" uid="uid://fqkyoxomue3g" path="res://enemies/enemy.gd" id="1_pf26q"]
+[ext_resource type="Script" uid="uid://1e4kgqn6uy0a" path="res://enemies/italian.gd" id="1_pf26q"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_is5ao"]
 animations = [{
