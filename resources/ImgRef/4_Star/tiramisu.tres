@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("1_4s1eq")
 image = ExtResource("1_3dk6g")
-difficulty = 5
+difficulty = 4
 dish_name = "Tiramisu"
 description = "You like Ladyfingers in your mouth don't you"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

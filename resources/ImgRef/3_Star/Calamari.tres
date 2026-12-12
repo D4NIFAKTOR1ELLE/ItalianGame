@@ -6,6 +6,6 @@
 [resource]
 script = ExtResource("1_rwjwu")
 image = ExtResource("1_uua6w")
-difficulty = 5
 dish_name = "Calamari"
+description = "Its an ex-squid-sit dish"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://csx3dglmeoq06"]
+
+[ext_resource type="Texture2D" uid="uid://bjuxgtt8kf8rk" path="res://assets/img/dishes/chicken_tagine.png" id="1_ax47d"]
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="2_67cjh"]
+
+[resource]
+script = ExtResource("2_67cjh")
+image = ExtResource("1_ax47d")
+difficulty = 5
+dish_name = "Chicken Tagine"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

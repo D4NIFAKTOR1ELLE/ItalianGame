@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("2_2gjwy")
 image = ExtResource("1_uuunk")
-difficulty = 5
+difficulty = 4
 dish_name = "Trileçe"
 description = "I was told if I said it was Serbian, I wouldn't see my family again #GloryToAlbania"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

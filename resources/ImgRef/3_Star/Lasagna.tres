@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://bh0nbei6rdnwy"]
+
+[ext_resource type="Texture2D" uid="uid://04p4wgy6ooxq" path="res://assets/img/dishes/lasagna.png" id="1_1aefg"]
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="2_deb7i"]
+
+[resource]
+script = ExtResource("2_deb7i")
+image = ExtResource("1_1aefg")
+dish_name = "Lasagna"
+description = "Real Gs move in silence like Lasagna"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

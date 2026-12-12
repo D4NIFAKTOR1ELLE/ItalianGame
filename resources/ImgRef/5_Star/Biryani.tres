@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("1_1npfa")
 image = ExtResource("1_10af6")
-difficulty = 4
+difficulty = 5
 dish_name = "Biryani"
 description = "Not Safe For #FFFFFF People"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

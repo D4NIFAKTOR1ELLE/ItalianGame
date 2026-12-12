@@ -6,7 +6,6 @@
 [resource]
 script = ExtResource("2_7gxp2")
 image = ExtResource("1_h7mtp")
-difficulty = 5
 dish_name = "Strawberry Pasta"
 description = "Tomato is red, strawberry is red, its fine, don't worry about it"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

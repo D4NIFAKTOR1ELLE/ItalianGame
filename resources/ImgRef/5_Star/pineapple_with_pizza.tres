@@ -4,7 +4,7 @@
 
 [resource]
 script = ExtResource("1_fiisg")
-difficulty = 4
+difficulty = 5
 dish_name = "Pineapple with Pizza"
-description = "UGH"
+description = "We're trying something new okay."
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

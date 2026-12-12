@@ -5,7 +5,7 @@ var target_position: Vector2 = Vector2()
 
 
 func init() -> void:
-	
+	pass
 
 func stop() -> void:
 	set_physics_process(false)

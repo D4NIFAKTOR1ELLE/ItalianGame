@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("2_33er5")
 image = ExtResource("1_mmwxo")
-difficulty = 1
+difficulty = 2
 dish_name = "Breadsticks"
-description = "An excellent appetiser"
+description = "Sticks and stones may break your bones, but you can also eat them"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"
