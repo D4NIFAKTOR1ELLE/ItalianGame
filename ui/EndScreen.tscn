@@ -63,14 +63,14 @@ horizontal_alignment = 2
 
 [node name="TotalScore" type="Label" parent="." unique_id=1566776335]
 anchors_preset = -1
-anchor_left = 0.5
-anchor_top = 0.606
-anchor_right = 0.6883681
-anchor_bottom = 0.5760578
-offset_left = -20.0
-offset_top = 65.31198
-offset_right = -64.0
-offset_bottom = 120.71454
+anchor_left = 0.483
+anchor_top = 0.71000004
+anchor_right = 0.633
+anchor_bottom = 0.76500005
+offset_left = -0.41601563
+offset_top = -0.08001709
+offset_right = -0.21600342
+offset_bottom = 0.27996826
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0.04755766, 0.047557645, 0.047557645, 1)
 theme_override_font_sizes/font_size = 23
@@ -79,7 +79,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="QuitMessage" type="RichTextLabel" parent="." unique_id=360511587]
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=360511587]
 visible = false
 anchors_preset = -1
 anchor_left = 0.3810764
@@ -98,11 +98,10 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="ReturnToStart" type="Button" parent="." unique_id=1617985796]
-visible = false
 anchors_preset = -1
-anchor_left = 0.36979166
-anchor_top = 0.8101852
-anchor_right = 0.7005208
+anchor_left = 0.3940972
+anchor_top = 0.8796296
+anchor_right = 0.6380208
 anchor_bottom = 0.9367284
 text = "RETURN TO START"
 metadata/_edit_use_anchors_ = true
