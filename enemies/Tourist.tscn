@@ -1,19 +1,60 @@
 [gd_scene format=3 uid="uid://dnwnhuhhf06ea"]
 
 [ext_resource type="Script" uid="uid://d1dfipg1ds4t8" path="res://enemies/script/tourist.gd" id="1_x23w1"]
+[ext_resource type="Texture2D" uid="uid://6a6rjyragsc0" path="res://assets/img/enemies/tourist.png" id="2_te73t"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_x23w1"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_h50tk"]
+atlas = ExtResource("2_te73t")
+region = Rect2(0, 178, 357, 178)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
-radius = 35.057095
+[sub_resource type="AtlasTexture" id="AtlasTexture_mh2fj"]
+atlas = ExtResource("2_te73t")
+region = Rect2(0, 0, 357, 178)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h50tk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h50tk")
+}],
+"loop": 0,
+"name": &"Dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mh2fj")
+}],
+"loop": 0,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h50tk")
+}],
+"loop": 0,
+"name": &"PickUp",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mh2fj"]
 
 [node name="Tourist" type="CharacterBody2D" unique_id=1291573450]
 collision_mask = 2
 script = ExtResource("1_x23w1")
+Max_speed = 180.0
+food_damage_inflicted = 10
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
 
-[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=10711089]
-sprite_frames = SubResource("SpriteFrames_x23w1")
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1275830566]
+position = Vector2(118, 0)
+sprite_frames = SubResource("SpriteFrames_h50tk")
+animation = &"Idle"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=488598993]
-shape = SubResource("CircleShape2D_bolyo")
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=1003587607]
+shape = SubResource("RectangleShape2D_mh2fj")
+
+[node name="AttackTimer" type="Timer" parent="." unique_id=300763528]
+
+[connection signal="timeout" from="AttackTimer" to="." method="_on_attack_timer_timeout"]

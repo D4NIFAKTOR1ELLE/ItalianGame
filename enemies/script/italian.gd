@@ -68,16 +68,19 @@ func _physics_process(_delta: float) -> void:
 	var direction = global_position.direction_to(target_position)
 	
 	if global_position.distance_to(target_position) <= 20:
-		global_position = (target_position + Vector2(20, 0))
-		velocity = Vector2.ZERO
-		sprite.play("PickUp")
-		
-		await get_tree().create_timer(2).timeout
-		
-		sprite.play("Idle")
-		
-	velocity = direction * Max_speed
-	move_and_slide()
+		pick_up()
+	else:
+		velocity = direction * Max_speed
+		move_and_slide()
+
+func pick_up() -> void:
+	global_position = (target_position + Vector2(20, 0))
+	velocity = Vector2.ZERO
+	sprite.play("PickUp")
+	
+	await get_tree().create_timer(2).timeout
+	
+	sprite.play("Idle")
 
 func die() -> void:
 	attack_timer.stop()

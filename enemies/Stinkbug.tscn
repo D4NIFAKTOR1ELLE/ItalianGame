@@ -55,10 +55,10 @@ metadata/_custom_type_script = "uid://fqkyoxomue3g"
 shape = SubResource("CircleShape2D_bolyo")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1913692907]
-self_modulate = Color(0.44, 0.44, 0.44, 1)
 sprite_frames = SubResource("SpriteFrames_bolyo")
-animation = &"Default"
+animation = &"Dead"
 autoplay = "Default"
+frame_progress = 1.0
 
 [node name="AttackTimer" type="Timer" parent="." unique_id=1006275925]
 wait_time = 2.0

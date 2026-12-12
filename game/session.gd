@@ -61,10 +61,12 @@ func add_spawn_roster() -> void:
 		enemies.append(load(Globals.enemy_table.get("wasp")))
 	
 	if dish_resource.difficulty > 2:
-		#enemies.append(load(Globals.enemy_table.get("tourist")))
 		enemies.append(load(Globals.enemy_table.get("stinkbug")))
+		enemies.append(load(Globals.enemy_table.get("tourist")))
 	
 	if dish_resource.difficulty > 3:
+		#Immediately deletes tourist
+		enemies.pop_back()
 		enemies.append(load(Globals.enemy_table.get("italian")))
 
 func spawn_enemy() -> void:
@@ -84,10 +86,10 @@ func pull_random_point() -> Vector2:
 	return random_point
 
 func game_over() -> void:
-	await get_tree().create_timer(5).timeout
+	enemy_root.process_mode = Node.PROCESS_MODE_DISABLED
+	await get_tree().create_timer(2).timeout
 	spawn_timer.stop()
 	session_end_timer.stop()
-	enemy_root.process_mode= Node.PROCESS_MODE_DISABLED
 	Game.game_over()
 
 func final_screen() -> void:
