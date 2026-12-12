@@ -32,7 +32,6 @@ func leave_session() -> void:
 func game_over() -> void:
 	var game_over_screen = Globals.game_over.instantiate()
 	add_child(game_over_screen)
-	teardown()
 
 func finish_game() -> void:
 	var end_screen = Globals.end_screen.instantiate()
@@ -50,4 +49,3 @@ func teardown():
 	
 	var start_screen = Globals.start_screen.instantiate()
 	get_tree().root.add_child(start_screen)
-	

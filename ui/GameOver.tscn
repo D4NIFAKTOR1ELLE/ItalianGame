@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://bwc7alpovf5tu"]
 
+[ext_resource type="Script" uid="uid://dbkeyd5tk7jhx" path="res://ui/game_over.gd" id="1_s2b5w"]
 [ext_resource type="Theme" uid="uid://67pcyqoapf05" path="res://ui/theme/ui_default.tres" id="2_xrird"]
 
 [node name="GameOver" type="CanvasLayer" unique_id=39087477]
+layer = 4
+script = ExtResource("1_s2b5w")
 
 [node name="BG" type="ColorRect" parent="." unique_id=424286938]
 anchors_preset = -1
@@ -16,14 +19,16 @@ theme = ExtResource("2_xrird")
 color = Color(0, 0, 0, 1)
 metadata/_edit_use_anchors_ = true
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BG" unique_id=1575589423]
-layout_mode = 1
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1575589423]
 anchors_preset = -1
 anchor_left = 0.17091836
 anchor_top = 0.07440476
 anchor_right = 0.87754035
 anchor_bottom = 0.5654762
-offset_left = 1.5258789e-05
+offset_left = -8.897949
+offset_top = -7.214287
+offset_right = -8.897949
+offset_bottom = 4.5714417
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 80
@@ -36,26 +41,22 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="Options" type="VBoxContainer" parent="BG" unique_id=44366574]
-layout_mode = 1
+[node name="Options" type="VBoxContainer" parent="." unique_id=44366574]
 anchors_preset = -1
 anchor_left = 0.41666666
 anchor_top = 0.7592593
 anchor_right = 0.625
 anchor_bottom = 0.8765432
-offset_left = 3.0
-offset_top = -9.222229
-offset_right = 3.0
-offset_bottom = -9.222229
+offset_top = -3.0517578e-05
 metadata/_edit_use_anchors_ = true
 
-[node name="Start" type="Button" parent="BG/Options" unique_id=1857748556]
+[node name="ReturnToStart" type="Button" parent="Options" unique_id=1857748556]
 layout_mode = 2
 size_flags_vertical = 3
-text = "START GAME"
+text = "RETURN TO START"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1102416183]
 volume_db = -17.175
 autoplay = true
 
-[connection signal="pressed" from="BG/Options/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Options/ReturnToStart" to="." method="_on_return_to_start_pressed"]

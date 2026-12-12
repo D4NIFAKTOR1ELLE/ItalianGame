@@ -17,7 +17,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_cwxvc")
 }],
-"loop": 2,
+"loop": 0,
 "name": &"Idle",
 "speed": 5.0
 }, {
@@ -25,13 +25,13 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_d5a5w")
 }],
-"loop": 2,
+"loop": 0,
 "name": &"Slap",
 "speed": 5.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
-radius = 74.03546
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fh5wg"]
+size = Vector2(101.66667, 144.16666)
 
 [node name="Hand" type="Area2D" unique_id=318480396]
 z_index = 7
@@ -42,10 +42,10 @@ script = ExtResource("1_64ff6")
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=145207808]
 position = Vector2(-3.3333333, 31.666666)
 sprite_frames = SubResource("SpriteFrames_bolyo")
-animation = &"Slap"
+animation = &"Idle"
 
 [node name="Collision" type="CollisionShape2D" parent="." unique_id=248961926]
-position = Vector2(1.6666666, -16.666666)
-shape = SubResource("CircleShape2D_bolyo")
+position = Vector2(-0.8333349, -8.75)
+shape = SubResource("RectangleShape2D_fh5wg")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

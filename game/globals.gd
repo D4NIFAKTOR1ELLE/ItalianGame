@@ -31,5 +31,5 @@ var enemy_table: Dictionary[String, String] = {
 	"fly": "res://enemies/Fly.tscn",
 	"tourist": "res://enemies/Tourist.tscn",
 	"italian": "res://enemies/Italian.tscn",
-	"slug": "res://enemies/Slug.tscn"
+	"stinkbug": "res://enemies/Stinkbug.tscn"
 }

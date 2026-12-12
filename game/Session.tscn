@@ -5,30 +5,56 @@
 [ext_resource type="Texture2D" uid="uid://t1rwmr11njqx" path="res://assets/img/plate.png" id="3_1bywp"]
 [ext_resource type="Texture2D" uid="uid://04p4wgy6ooxq" path="res://assets/img/dishes/lasagna.png" id="4_jnpqr"]
 [ext_resource type="Script" uid="uid://yvygyceyumqg" path="res://game/food.gd" id="4_xfn38"]
+[ext_resource type="Texture2D" uid="uid://c12v2ymcq8ywj" path="res://assets/img/food_mask.png" id="6_tqoqo"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
 radius = 227.17834
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_0yjf3"]
+atlas = ExtResource("6_tqoqo")
+region = Rect2(0, 900, 900, 900)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ga3jr"]
+atlas = ExtResource("6_tqoqo")
+region = Rect2(900, 900, 900, 900)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ulevs"]
+atlas = ExtResource("6_tqoqo")
+region = Rect2(900, 0, 900, 900)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ts2g"]
+atlas = ExtResource("6_tqoqo")
+region = Rect2(0, 0, 900, 900)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_bolyo"]
 animations = [{
-"frames": [],
-"loop": 1,
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0yjf3")
+}],
+"loop": 0,
 "name": &"AlmostEaten",
 "speed": 5.0
 }, {
-"frames": [],
-"loop": 1,
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ga3jr")
+}],
+"loop": 0,
 "name": &"Eaten",
 "speed": 5.0
 }, {
-"frames": [],
-"loop": 1,
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ulevs")
+}],
+"loop": 0,
 "name": &"HalfEaten",
 "speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": null
+"texture": SubResource("AtlasTexture_4ts2g")
 }],
 "loop": 0,
 "name": &"Normal",
@@ -125,15 +151,17 @@ script = ExtResource("4_xfn38")
 position = Vector2(-2, 1)
 shape = SubResource("CircleShape2D_bolyo")
 
-[node name="Sprite" type="Sprite2D" parent="Food" unique_id=368235743]
-position = Vector2(1.000061, -8.9999695)
-scale = Vector2(0.4, 0.4)
-texture = ExtResource("4_jnpqr")
-
-[node name="Mask" type="AnimatedSprite2D" parent="." unique_id=222691110]
-position = Vector2(568, 357)
+[node name="Mask" type="AnimatedSprite2D" parent="Food" unique_id=222691110]
+clip_children = 1
+position = Vector2(-1, 0)
+scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_bolyo")
-animation = &"Eaten"
+animation = &"Normal"
+
+[node name="Sprite" type="Sprite2D" parent="Food/Mask" unique_id=368235743]
+position = Vector2(4.000122, -17.999939)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("4_jnpqr")
 
 [node name="Enemies" type="Node2D" parent="." unique_id=125145056]
 z_index = 2

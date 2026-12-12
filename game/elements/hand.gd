@@ -14,8 +14,6 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("left_click"):
 		slap()
 
-
-
 func slap() -> void:
 	if locked:
 		return

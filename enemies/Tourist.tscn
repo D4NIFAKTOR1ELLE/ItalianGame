@@ -2,7 +2,18 @@
 
 [ext_resource type="Script" uid="uid://d1dfipg1ds4t8" path="res://enemies/script/tourist.gd" id="1_x23w1"]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_x23w1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
+radius = 35.057095
+
 [node name="Tourist" type="CharacterBody2D" unique_id=1291573450]
 collision_mask = 2
 script = ExtResource("1_x23w1")
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=10711089]
+sprite_frames = SubResource("SpriteFrames_x23w1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=488598993]
+shape = SubResource("CircleShape2D_bolyo")

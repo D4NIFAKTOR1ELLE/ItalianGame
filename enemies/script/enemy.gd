@@ -30,6 +30,7 @@ func _physics_process(delta: float) -> void:
 
 func take_damage(damage: int) -> void:
 	Health = Health - damage
+	create_tween().tween_property(sprite, "self_modulate", Color.WHITE, 0.2).from(Color(1.0, 0.444, 0.375))
 	
 	if Health <= 0:
 		die()
@@ -39,7 +40,7 @@ func death_anim() -> void:
 		return
 	
 	dying = true
-
+	
 	#Invulnerability to further hits
 	set_collision_mask_value(1, false)
 	#DIsables movement
@@ -48,6 +49,7 @@ func death_anim() -> void:
 	sprite.play("Dead")
 	
 	await get_tree().create_timer(1).timeout
+	create_tween().tween_property(sprite, "self_modulate", Color.TRANSPARENT, 0.2).from(Color.WHITE)
 	queue_free()
 
 func die() -> void:
