@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bipftbb8gntoy"
-path="res://.godot/imported/HalfOnion.png-cc2fe8f837b5f0a87e97cb6cd5f74532.ctex"
+uid="uid://cha1obhu761oa"
+path="res://.godot/imported/burnt_toast.png-8bc71955c184006ecf3b039752c0ab4b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/HalfOnion.png"
-dest_files=["res://.godot/imported/HalfOnion.png-cc2fe8f837b5f0a87e97cb6cd5f74532.ctex"]
+source_file="res://assets/img/dishes/burnt_toast.png"
+dest_files=["res://.godot/imported/burnt_toast.png-8bc71955c184006ecf3b039752c0ab4b.ctex"]
 
 [params]
 

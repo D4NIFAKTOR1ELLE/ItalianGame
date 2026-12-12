@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xrgvnu4jwjhh"
-path="res://.godot/imported/Fish.png-cfc032f43b35a7eea28e3a163db4ce89.ctex"
+uid="uid://bipftbb8gntoy"
+path="res://.godot/imported/half_onion.png-fb75e280f0cbb8d392307ac3636b29d8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/Fish.png"
-dest_files=["res://.godot/imported/Fish.png-cfc032f43b35a7eea28e3a163db4ce89.ctex"]
+source_file="res://assets/img/dishes/half_onion.png"
+dest_files=["res://.godot/imported/half_onion.png-fb75e280f0cbb8d392307ac3636b29d8.ctex"]
 
 [params]
 

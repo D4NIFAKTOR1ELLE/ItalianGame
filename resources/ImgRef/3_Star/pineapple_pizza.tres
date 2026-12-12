@@ -1,9 +1,11 @@
 [gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://bb6rapwm7oi8x"]
 
 [ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_6gsjc"]
+[ext_resource type="Texture2D" uid="uid://dln8j5h21v36o" path="res://assets/img/dishes/pineapple_pizza.png" id="1_txg6h"]
 
 [resource]
 script = ExtResource("1_6gsjc")
+image = ExtResource("1_txg6h")
 dish_name = "Pineapple Pizza"
 description = "We don't have to pretend to hate it anymore, we can live authentically now, don't be afriad"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

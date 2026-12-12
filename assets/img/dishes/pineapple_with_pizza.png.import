@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://vwf488tmmce3"
-path="res://.godot/imported/Aspic.jpg-62c0fba21e817edf769cf9c832fb03e1.ctex"
+uid="uid://nnyr0rhq570b"
+path="res://.godot/imported/pineapple_with_pizza.png-7dcf88377cda342d9170676d21388e3e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/Aspic.jpg"
-dest_files=["res://.godot/imported/Aspic.jpg-62c0fba21e817edf769cf9c832fb03e1.ctex"]
+source_file="res://assets/img/dishes/pineapple_with_pizza.png"
+dest_files=["res://.godot/imported/pineapple_with_pizza.png-7dcf88377cda342d9170676d21388e3e.ctex"]
 
 [params]
 

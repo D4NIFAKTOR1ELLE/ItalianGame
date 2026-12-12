@@ -1,12 +1,12 @@
 [gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://bvkmbgvq6wi5g"]
 
-[ext_resource type="Texture2D" uid="uid://dq8edgwbipark" path="res://assets/img/dishes/breadsticks.png" id="1_sq2ts"]
+[ext_resource type="Texture2D" uid="uid://b14lmeeobu1f0" path="res://assets/img/dishes/fish.png" id="1_sq2ts"]
 [ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_wk3bu"]
 
 [resource]
 script = ExtResource("1_wk3bu")
 image = ExtResource("1_sq2ts")
 difficulty = 1
-dish_name = "Bread Sticks"
+dish_name = "Sprinkle Fish"
 description = "Sticks and stones may break your bones, but you can also eat the them"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bapytab7jm2kc"
-path="res://.godot/imported/IMG_0180.webp-d28a6afe99399202a931439b1e6a091f.ctex"
+uid="uid://be37m0llyphn1"
+path="res://.godot/imported/aspic.png-c393bad34fc57eae3613434a3f623db0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/IMG_0180.webp"
-dest_files=["res://.godot/imported/IMG_0180.webp-d28a6afe99399202a931439b1e6a091f.ctex"]
+source_file="res://assets/img/dishes/aspic.png"
+dest_files=["res://.godot/imported/aspic.png-c393bad34fc57eae3613434a3f623db0.ctex"]
 
 [params]
 

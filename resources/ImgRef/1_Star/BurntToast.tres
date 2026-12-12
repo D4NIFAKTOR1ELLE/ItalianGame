@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://cgr4761kqgpwj"]
 
-[ext_resource type="Texture2D" uid="uid://cch7a6b1js2rr" path="res://resources/Images/1d6cdaa7ff2acfa9167cd1738d14316b.640x640x1.jpg" id="1_lv1jw"]
+[ext_resource type="Texture2D" uid="uid://cha1obhu761oa" path="res://assets/img/dishes/burnt_toast.png" id="1_lv1jw"]
 [ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="2_uvv5h"]
 
 [resource]

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://du0aib0mpxy1w"
-path="res://.godot/imported/Boot.png-874a612930640349582c303faea0b800.ctex"
+uid="uid://derelfy2lj316"
+path="res://.godot/imported/tortellini.png-061ae025b9d3659a3e088af321151e3c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/Boot.png"
-dest_files=["res://.godot/imported/Boot.png-874a612930640349582c303faea0b800.ctex"]
+source_file="res://assets/img/dishes/tortellini.png"
+dest_files=["res://.godot/imported/tortellini.png-061ae025b9d3659a3e088af321151e3c.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blir7p2avjvy5"
-path="res://.godot/imported/Cheese-Tortellini-and-Sausage-V2.jpeg-7628217d9aaab53ef012fdb2915f1ca2.ctex"
+uid="uid://xmojnsxdj22x"
+path="res://.godot/imported/cacio_e_pepe.png-6f1640d46d1e9119cbe87d01294d93f0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/Cheese-Tortellini-and-Sausage-V2.jpeg"
-dest_files=["res://.godot/imported/Cheese-Tortellini-and-Sausage-V2.jpeg-7628217d9aaab53ef012fdb2915f1ca2.ctex"]
+source_file="res://assets/img/dishes/cacio_e_pepe.png"
+dest_files=["res://.godot/imported/cacio_e_pepe.png-6f1640d46d1e9119cbe87d01294d93f0.ctex"]
 
 [params]
 

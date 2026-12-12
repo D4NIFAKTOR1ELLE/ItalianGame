@@ -1,9 +1,11 @@
 [gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://c1jms4sqc7amt"]
 
 [ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_fiisg"]
+[ext_resource type="Texture2D" uid="uid://nnyr0rhq570b" path="res://assets/img/dishes/pineapple_with_pizza.png" id="1_kqc7o"]
 
 [resource]
 script = ExtResource("1_fiisg")
+image = ExtResource("1_kqc7o")
 difficulty = 5
 dish_name = "Pineapple with Pizza"
 description = "We're trying something new okay."

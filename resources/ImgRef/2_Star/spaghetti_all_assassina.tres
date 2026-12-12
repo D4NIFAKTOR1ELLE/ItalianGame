@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://be04557dh1w0i"]
+
+[ext_resource type="Texture2D" uid="uid://2lt74ehltn8j" path="res://assets/img/dishes/spaghetti_all_assassina.png" id="1_0n46r"]
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_vp2oa"]
+
+[resource]
+script = ExtResource("1_vp2oa")
+image = ExtResource("1_0n46r")
+difficulty = 2
+dish_name = "Spaghetti all'Assassina"
+description = "Served with an adequate squart of sour cream"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

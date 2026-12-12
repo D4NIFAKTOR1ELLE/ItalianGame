@@ -1,9 +1,11 @@
 [gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://3q5edc6drpvc"]
 
 [ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_m58e6"]
+[ext_resource type="Texture2D" uid="uid://e7ksor6oh3uh" path="res://assets/img/dishes/old_boot.png" id="1_shit4"]
 
 [resource]
 script = ExtResource("1_m58e6")
+image = ExtResource("1_shit4")
 difficulty = 1
 dish_name = "Boot"
 description = "These boots are made for munching"

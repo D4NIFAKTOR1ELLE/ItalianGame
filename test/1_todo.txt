@@ -3,6 +3,8 @@ TODO
 MAIN
 - Fix the pulling from Game dishes array to not pop all 3 candidates
 - MUSIC
+- Sprinkle Fish description
+- Tortellini description
 
 OPTIONAL
 - Running from cops minigame on failure/game over state

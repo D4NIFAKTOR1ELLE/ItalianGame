@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cnb25nwm1ert6"
-path="res://.godot/imported/Cacio-e-Pepe-e44b9f8.jpg-d060df9eba2fb830914285206a8acd79.ctex"
+uid="uid://2lt74ehltn8j"
+path="res://.godot/imported/spaghetti_all_assassina.png-a87a8c7c079888165d2429fa23902547.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/Cacio-e-Pepe-e44b9f8.jpg"
-dest_files=["res://.godot/imported/Cacio-e-Pepe-e44b9f8.jpg-d060df9eba2fb830914285206a8acd79.ctex"]
+source_file="res://assets/img/dishes/spaghetti_all_assassina.png"
+dest_files=["res://.godot/imported/spaghetti_all_assassina.png-a87a8c7c079888165d2429fa23902547.ctex"]
 
 [params]
 

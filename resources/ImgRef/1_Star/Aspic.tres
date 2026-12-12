@@ -1,9 +1,11 @@
 [gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://cvh7yhwgjknox"]
 
+[ext_resource type="Texture2D" uid="uid://be37m0llyphn1" path="res://assets/img/dishes/aspic.png" id="1_chs8c"]
 [ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_tb4xh"]
 
 [resource]
 script = ExtResource("1_tb4xh")
+image = ExtResource("1_chs8c")
 difficulty = 1
 dish_name = "Aspic"
 description = "They ate this in the war (And still do in Germany)"

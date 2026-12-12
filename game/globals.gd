@@ -19,8 +19,11 @@ var dish_table: Dictionary[String, String] = {
 	
 	"breadsticks": "res://resources/ImgRef/2_Star/breadsticks.tres",
 	"whole_onion": "res://resources/ImgRef/2_Star/whole_onion.tres",
-	"tiramisu": "res://resources/ImgRef/4_Star/tiramisu.tres",
 	"pineapple_pizza": "res://resources/ImgRef/3_Star/pineapple_pizza.tres",
+
+	"tiramisu": "res://resources/ImgRef/4_Star/tiramisu.tres",
+	
+
 	"pineapple_with_pizza": "res://resources/ImgRef/5_Star/pineapple_with_pizza.tres",
 	"pasta_with_strawberries": "res://resources/ImgRef/3_Star/pasta_with_strawberries.tres",
 }

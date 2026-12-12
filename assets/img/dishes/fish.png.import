@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cch7a6b1js2rr"
-path="res://.godot/imported/1d6cdaa7ff2acfa9167cd1738d14316b.640x640x1.jpg-49a579ab398727be92eda2fc21318566.ctex"
+uid="uid://b14lmeeobu1f0"
+path="res://.godot/imported/fish.png-2c7bb8463b7613ae82cd5d5837216ef5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/Images/1d6cdaa7ff2acfa9167cd1738d14316b.640x640x1.jpg"
-dest_files=["res://.godot/imported/1d6cdaa7ff2acfa9167cd1738d14316b.640x640x1.jpg-49a579ab398727be92eda2fc21318566.ctex"]
+source_file="res://assets/img/dishes/fish.png"
+dest_files=["res://.godot/imported/fish.png-2c7bb8463b7613ae82cd5d5837216ef5.ctex"]
 
 [params]
 
