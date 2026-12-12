@@ -8,4 +8,5 @@ script = ExtResource("2_67cjh")
 image = ExtResource("1_ax47d")
 difficulty = 5
 dish_name = "Chicken Tagine"
+description = "Tagine youre it"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

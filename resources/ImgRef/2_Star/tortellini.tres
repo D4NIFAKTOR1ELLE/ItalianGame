@@ -8,4 +8,5 @@ script = ExtResource("1_xsdbo")
 image = ExtResource("1_f0anv")
 difficulty = 2
 dish_name = "Tortellini"
+description = "It beat the the Harellini"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"
