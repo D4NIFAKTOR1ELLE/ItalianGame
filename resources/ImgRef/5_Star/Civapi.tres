@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://ddnu1s02ajif5"]
+
+[ext_resource type="Texture2D" uid="uid://b0tkxic2d03mu" path="res://assets/img/dishes/cevapi.png" id="1_rt3hm"]
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="2_ltdpg"]
+
+[resource]
+script = ExtResource("2_ltdpg")
+image = ExtResource("1_rt3hm")
+difficulty = 5
+dish_name = "Ćevapi"
+description = "Call me your Ćeva papi"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

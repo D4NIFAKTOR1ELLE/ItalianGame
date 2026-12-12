@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://cudgf0kb5ml1v"]
+
+[ext_resource type="Texture2D" uid="uid://xmojnsxdj22x" path="res://assets/img/dishes/cacio_e_pepe.png" id="1_xby4w"]
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="2_0q5og"]
+
+[resource]
+script = ExtResource("2_0q5og")
+image = ExtResource("1_xby4w")
+dish_name = "Cacio-e-pepe"
+description = "Legally distinct from that damn frog"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://birwo8q6uqnyf"]
+
+[ext_resource type="Texture2D" uid="uid://2lt74ehltn8j" path="res://assets/img/dishes/spaghetti_all_assassina.png" id="1_b1e8r"]
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="2_naqfy"]
+
+[resource]
+script = ExtResource("2_naqfy")
+image = ExtResource("1_b1e8r")
+difficulty = 4
+dish_name = "Spaghetti all'assassina"
+description = "If i didn't include this, the mob would All'Assainate me"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"
