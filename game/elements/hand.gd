@@ -23,13 +23,13 @@ func slap() -> void:
 	locked = true
 
 	set_collision_mask_value(1, true)
+	sprite.play("Slap")
 	
 	await get_tree().create_timer(0.5).timeout
 	
-	print("Slap")
-	
 	set_collision_mask_value(1, false)
 	locked = false
+	sprite.play("Idle")
 
 func _on_body_entered(body: Node2D) -> void:
 	if body is Enemy:
