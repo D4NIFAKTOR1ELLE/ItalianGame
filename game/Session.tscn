@@ -112,14 +112,14 @@ wait_time = 90.0
 
 [node name="Food" type="Area2D" parent="." unique_id=391424620]
 
+[node name="Collision" type="CollisionShape2D" parent="Food" unique_id=924302940]
+position = Vector2(569, 357)
+shape = SubResource("CircleShape2D_bolyo")
+
 [node name="Sprite" type="Sprite2D" parent="Food" unique_id=368235743]
 position = Vector2(572, 347)
 scale = Vector2(0.4, 0.4)
 texture = ExtResource("4_jnpqr")
-
-[node name="Collision" type="CollisionShape2D" parent="Food" unique_id=924302940]
-position = Vector2(569, 357)
-shape = SubResource("CircleShape2D_bolyo")
 
 [node name="Mask" type="AnimatedSprite2D" parent="." unique_id=222691110]
 position = Vector2(568, 357)

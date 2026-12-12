@@ -53,3 +53,8 @@ shape = SubResource("CircleShape2D_bolyo")
 self_modulate = Color(0.44, 0.44, 0.44, 1)
 sprite_frames = SubResource("SpriteFrames_bolyo")
 animation = &"Default"
+
+[node name="AttackTimer" type="Timer" parent="." unique_id=1006275925]
+wait_time = 2.0
+
+[connection signal="timeout" from="AttackTimer" to="." method="_on_attack_timer_timeout"]

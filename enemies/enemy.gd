@@ -13,8 +13,9 @@ class_name Enemy
 @export var damage_frequency: float = 2.0
 
 @onready var sprite: AnimatedSprite2D = $Sprite
+@onready var attack_timer: Timer = $AttackTimer
 
-func _ready() -> void:
+func init() -> void:
 	pass
 
 func _physics_process(delta: float) -> void:
@@ -46,3 +47,6 @@ func inflict_damage() -> void:
 #What does the enemy do when it reaches the food plate?
 func stop() -> void:
 	pass
+
+func _on_attack_timer_timeout() -> void:
+	inflict_damage()

@@ -17,12 +17,16 @@ var base_rect: Rect2
 var sides: Array[Vector2] = []
 var enemies: Array[PackedScene] = []
 
+var dish_health: int = 50
+var food_center: Vector2 = food.global_position
+
 func session_start() -> void:
 	session_end_timer.wait_time = session_time
 	add_spawn_roster()
 	food.texture = dish_resource.image
 	#Max difficulty would be every half sec, min difficulty is 2.5
 	spawn_timer.wait_time = (6 - dish_resource.difficulty) / 0.5
+	dish_health = (10 - dish_resource.difficulty) * 10
 	
 	session_end_timer.start()
 	spawn_timer.start()
