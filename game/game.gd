@@ -6,6 +6,7 @@ var hand: Hand
 
 var score: int = 0
 var dishes_completed: Array[DishRes] = []
+var countdown_to_finish: int = 5
 
 var dishes: Array[String]
 

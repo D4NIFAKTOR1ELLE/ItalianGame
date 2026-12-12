@@ -16,6 +16,7 @@ var dish_resource: DishRes
 var base_rect: Rect2
 var sides: Array[Vector2] = []
 var enemies: Array[PackedScene] = []
+var rng: RandomNumberGenerator = RandomNumberGenerator.new()
 
 var food_center: Vector2
 
@@ -59,12 +60,12 @@ func add_spawn_roster() -> void:
 	if dish_resource.difficulty > 1:
 		enemies.append(load(Globals.enemy_table.get("wasp")))
 	
-	#if dish_resource.difficulty > 2:
+	if dish_resource.difficulty > 2:
 		#enemies.append(load(Globals.enemy_table.get("tourist")))
-		#enemies.append(load(Globals.enemy_table.get("slug")))
+		enemies.append(load(Globals.enemy_table.get("stinkbug")))
 	
-	#if dish_resource.difficulty > 3:
-		#enemies.append(load(Globals.enemy_table.get("italian")))
+	if dish_resource.difficulty > 3:
+		enemies.append(load(Globals.enemy_table.get("italian")))
 
 func spawn_enemy() -> void:
 	spawn_timer.stop()
