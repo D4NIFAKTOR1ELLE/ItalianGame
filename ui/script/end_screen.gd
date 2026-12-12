@@ -28,7 +28,6 @@ func reveal() -> void:
 	
 	await get_tree().create_timer(1).timeout
 	
-	$QuitMessage.show()
 	$ReturnToStart.show()
 
 func _on_return_to_start_pressed() -> void:
