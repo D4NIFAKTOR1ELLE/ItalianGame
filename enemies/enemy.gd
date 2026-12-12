@@ -42,7 +42,7 @@ func die() -> void:
 	sprite.play("Dead")
 
 func inflict_damage() -> void:
-	pass
+	Game.session.food.take_damage(food_damage_inflicted)
 
 #What does the enemy do when it reaches the food plate?
 func stop() -> void:

@@ -9,7 +9,7 @@ class_name Session
 @onready var spawn_timer: Timer = $SpawnTimer
 @onready var timer_label: Label = $UI/TimeLabel
 @onready var paper_background: TextureRect = $UI/PaperBackground
-@onready var food: TextureRect = $Food
+@onready var food: Food = $Food
 @onready var enemy_root: Node = $Enemies
 
 var dish_resource: DishRes
@@ -17,16 +17,16 @@ var base_rect: Rect2
 var sides: Array[Vector2] = []
 var enemies: Array[PackedScene] = []
 
-var dish_health: int = 50
-var food_center: Vector2 = food.global_position
+var food_center: Vector2
 
 func session_start() -> void:
 	session_end_timer.wait_time = session_time
 	add_spawn_roster()
-	food.texture = dish_resource.image
+	create_spawn_field()
+	food.sprite.texture = dish_resource.image
+	food.init()
 	#Max difficulty would be every half sec, min difficulty is 2.5
 	spawn_timer.wait_time = (6 - dish_resource.difficulty) / 0.5
-	dish_health = (10 - dish_resource.difficulty) * 10
 	
 	session_end_timer.start()
 	spawn_timer.start()
@@ -36,7 +36,7 @@ func session_finish() -> void:
 	Game.leave_session()
 
 func create_spawn_field() -> void:
-	Rect2(paper_background.position, paper_background.size).grow(20)
+	base_rect = Rect2(paper_background.position, paper_background.size).grow(20)
 	
 	sides = [
 		#Left
@@ -51,22 +51,24 @@ func create_spawn_field() -> void:
 
 func add_spawn_roster() -> void:
 	enemies.append(load(Globals.enemy_table.get("ant")))
-	enemies.append(load(Globals.enemy_table.get("wasp")))
-	
-	if dish_resource.difficulty > 1:
-		enemies.append(load(Globals.enemy_table.get("slug")))
-	
-	if dish_resource.difficulty > 2:
-		enemies.append(load(Globals.enemy_table.get("tourist")))
-	
-	if dish_resource.difficulty > 3:
-		enemies.append(load(Globals.enemy_table.get("italian")))
+	#enemies.append(load(Globals.enemy_table.get("wasp")))
+	#
+	#if dish_resource.difficulty > 1:
+		#enemies.append(load(Globals.enemy_table.get("slug")))
+	#
+	#if dish_resource.difficulty > 2:
+		#enemies.append(load(Globals.enemy_table.get("tourist")))
+	#
+	#if dish_resource.difficulty > 3:
+		#enemies.append(load(Globals.enemy_table.get("italian")))
 
 func spawn_enemy() -> void:
+	spawn_timer.stop()
 	var new_enemy: Enemy = enemies.pick_random().instantiate()
 	new_enemy.global_position = pull_random_point()
 	
 	enemy_root.add_child(new_enemy)
+	new_enemy.init()
 	spawn_timer.start()
 
 func pull_random_point() -> Vector2:
@@ -99,9 +101,6 @@ func _on_timer_timeout() -> void:
 	session_end_timer.stop()
 	Game.dishes_completed.append(dish_resource)
 	session_finish()
-
-func _on_spawn_timer_timeout() -> void:
-	spawn_enemy()
 
 func _on_food_body_entered(body: Node2D) -> void:
 	if body is Enemy:

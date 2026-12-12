@@ -1,9 +1,11 @@
 [gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://ti4cdc1k1mmy"]
 
 [ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_dajc8"]
+[ext_resource type="Texture2D" uid="uid://cgqbpqmjvbden" path="res://assets/img/dishes/whole_onion.png" id="1_xw1os"]
 
 [resource]
 script = ExtResource("1_dajc8")
+image = ExtResource("1_xw1os")
 difficulty = 2
 dish_name = "Whole Onion"
 description = "Stink"
