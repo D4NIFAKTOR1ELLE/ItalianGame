@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://ds60m5lhcoxo2"]
+
+[ext_resource type="Texture2D" uid="uid://dq8edgwbipark" path="res://assets/img/dishes/breadsticks.png" id="1_mmwxo"]
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="2_33er5"]
+
+[resource]
+script = ExtResource("2_33er5")
+image = ExtResource("1_mmwxo")
+difficulty = 1
+dish_name = "Breadsticks"
+description = "An excellent appetiser"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

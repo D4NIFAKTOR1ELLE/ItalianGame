@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://bqewtl6t7mx4o"]
+
+[ext_resource type="Texture2D" uid="uid://bevh1bmke5lqv" path="res://assets/img/dishes/strawberry_pasta.png" id="1_h7mtp"]
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="2_7gxp2"]
+
+[resource]
+script = ExtResource("2_7gxp2")
+image = ExtResource("1_h7mtp")
+difficulty = 5
+dish_name = "Strawberry Pasta"
+description = "Tomato is red, strawberry is red, its fine, don't worry about it"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

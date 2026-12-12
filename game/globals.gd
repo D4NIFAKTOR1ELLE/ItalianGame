@@ -17,12 +17,12 @@ var dish_table: Dictionary[String, String] = {
 	"burnt_toast": "res://resources/ImgRef/1_Star/BurntToast.tres",
 	"sprinkle_fish": "res://resources/ImgRef/1_Star/SprinkleFish.tres",
 	
-	"breadsticks": "res://resources/ImgRef/breadsticks.tres",
-	"whole_onion": "res://resources/ImgRef/whole_onion.tres",
-	"tiramisu": "res://resources/ImgRef/tiramisu.tres",
-	"pineapple_pizza": "res://resources/ImgRef/pineapple_pizza.tres",
-	"pineapple_with_pizza": "res://resources/ImgRef/pineapple_with_pizza.tres",
-	"pasta_with_strawberries": "res://resources/ImgRef/pasta_with_strawberries.tres",
+	"breadsticks": "res://resources/ImgRef/2_Star/breadsticks.tres",
+	"whole_onion": "res://resources/ImgRef/2_Star/whole_onion.tres",
+	"tiramisu": "res://resources/ImgRef/4_Star/tiramisu.tres",
+	"pineapple_pizza": "res://resources/ImgRef/3_Star/pineapple_pizza.tres",
+	"pineapple_with_pizza": "res://resources/ImgRef/5_Star/pineapple_with_pizza.tres",
+	"pasta_with_strawberries": "res://resources/ImgRef/3_Star/pasta_with_strawberries.tres",
 }
 
 var enemy_table: Dictionary[String, String] = {

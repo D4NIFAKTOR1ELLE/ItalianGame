@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://6mfufjtwd2a3"]
+
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_1npfa"]
+[ext_resource type="Texture2D" uid="uid://tlckoodu85fw" path="res://assets/img/dishes/biryani.png" id="1_10af6"]
+
+[resource]
+script = ExtResource("1_1npfa")
+image = ExtResource("1_10af6")
+difficulty = 4
+dish_name = "Biryani"
+description = "Not Safe For #FFFFFF People"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

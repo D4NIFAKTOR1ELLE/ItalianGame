@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://cpq6hper58ata"]
+
+[ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_rwjwu"]
+[ext_resource type="Texture2D" uid="uid://clg1wuo438bxw" path="res://assets/img/dishes/calamari.png" id="1_uua6w"]
+
+[resource]
+script = ExtResource("1_rwjwu")
+image = ExtResource("1_uua6w")
+difficulty = 5
+dish_name = "Calamari"
+metadata/_custom_type_script = "uid://b3mgnaifg3s7l"
