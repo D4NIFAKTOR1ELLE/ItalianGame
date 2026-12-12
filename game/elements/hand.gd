@@ -33,4 +33,4 @@ func slap() -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body is Enemy:
-		print(body.name)
+		body.take_damage(10)

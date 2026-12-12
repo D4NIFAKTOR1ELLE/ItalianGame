@@ -4,6 +4,7 @@ var target_position: Vector2 = Vector2()
 
 func init() -> void:
 	target_position = (Game.session.food_center - global_position).normalized()
+	sprite.rotation = target_position.angle()
 
 func stop() -> void:
 	set_physics_process(false)

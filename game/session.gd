@@ -8,7 +8,7 @@ class_name Session
 @onready var session_end_timer: Timer = $SessionEndTimer
 @onready var spawn_timer: Timer = $SpawnTimer
 @onready var timer_label: Label = $UI/TimeLabel
-@onready var paper_background: TextureRect = $UI/PaperBackground
+@onready var paper_background: TextureRect = $UI/Parallax2D/PaperBackground
 @onready var food: Food = $Food
 @onready var enemy_root: Node = $Enemies
 

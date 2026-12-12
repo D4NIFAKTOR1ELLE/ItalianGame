@@ -35,11 +35,15 @@ func take_damage(damage: int) -> void:
 
 func die() -> void:
 	#Invulnerability to further hits
+	attack_timer.stop()
 	set_collision_mask_value(1, false)
 	#DIsables movement
 	set_physics_process(false)
 	
 	sprite.play("Dead")
+	
+	await get_tree().create_timer(1).timeout
+	queue_free()
 
 func inflict_damage() -> void:
 	Game.session.food.take_damage(food_damage_inflicted)
