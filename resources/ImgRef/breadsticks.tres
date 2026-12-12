@@ -1,9 +1,11 @@
 [gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://ds60m5lhcoxo2"]
 
+[ext_resource type="Texture2D" uid="uid://dq8edgwbipark" path="res://assets/img/dishes/breadsticks.png" id="1_rwe7t"]
 [ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_vadsf"]
 
 [resource]
 script = ExtResource("1_vadsf")
+image = ExtResource("1_rwe7t")
 difficulty = 1
 dish_name = "Breadsticks"
 description = "An excellent appetiser"

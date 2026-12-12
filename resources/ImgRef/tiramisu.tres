@@ -1,9 +1,11 @@
 [gd_resource type="Resource" script_class="DishRes" format=3 uid="uid://d1gitsvbxpitg"]
 
 [ext_resource type="Script" uid="uid://b3mgnaifg3s7l" path="res://resources/res/dishres.gd" id="1_4s1eq"]
+[ext_resource type="Texture2D" uid="uid://h2vfgb4sk2sw" path="res://assets/img/dishes/tiramisu.png" id="1_m8uaq"]
 
 [resource]
 script = ExtResource("1_4s1eq")
+image = ExtResource("1_m8uaq")
 difficulty = 5
 dish_name = "Tiramisu"
 description = "You like Ladyfingers in your mouth don't you Squidward"

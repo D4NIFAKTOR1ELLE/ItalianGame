@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cvmdei3pfl7io"]
+
+[ext_resource type="Script" uid="uid://fqkyoxomue3g" path="res://enemies/enemy.gd" id="1_pf26q"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_is5ao"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"Dead",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"PickUp",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"Swatted",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
+radius = 49.0
+
+[node name="Italian" type="CharacterBody2D" unique_id=1291573450]
+script = ExtResource("1_pf26q")
+metadata/_custom_type_script = "uid://fqkyoxomue3g"
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=38783657]
+sprite_frames = SubResource("SpriteFrames_is5ao")
+animation = &"Dead"
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=1332298728]
+shape = SubResource("CircleShape2D_bolyo")

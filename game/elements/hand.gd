@@ -2,7 +2,7 @@ extends Area2D
 
 class_name Hand
 
-@onready var sprite: Sprite2D = $Sprite
+@onready var sprite: AnimatedSprite2D = $Sprite
 @onready var collision: CollisionShape2D = $Collision
 
 var locked: bool = false
@@ -25,7 +25,7 @@ func slap() -> void:
 	set_collision_mask_value(1, true)
 	sprite.play("Slap")
 	
-	await get_tree().create_timer(0.5).timeout
+	await get_tree().create_timer(0.3).timeout
 	
 	set_collision_mask_value(1, false)
 	locked = false
