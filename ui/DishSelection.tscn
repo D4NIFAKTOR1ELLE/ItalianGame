@@ -2,7 +2,8 @@
 
 [ext_resource type="Script" uid="uid://c0aav1ee4o6o0" path="res://ui/dish_selection.gd" id="1_lbsjb"]
 [ext_resource type="Theme" uid="uid://67pcyqoapf05" path="res://ui/theme/ui_default.tres" id="2_pttcu"]
-[ext_resource type="Texture2D" uid="uid://qqlhnyg7y22r" path="res://assets/img/paper_background.jpg" id="3_r11h1"]
+[ext_resource type="Texture2D" uid="uid://cubdsfc5dsujv" path="res://assets/img/UI/Interior.png" id="3_lbsjb"]
+[ext_resource type="Texture2D" uid="uid://creioubjblr02" path="res://assets/img/UI/DishSelect.jpg" id="4_lbsjb"]
 
 [node name="DishSelection" type="CanvasLayer" unique_id=39087477]
 script = ExtResource("1_lbsjb")
@@ -16,7 +17,7 @@ anchor_bottom = 1.0231482
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_pttcu")
-texture = ExtResource("3_r11h1")
+texture = ExtResource("3_lbsjb")
 expand_mode = 1
 metadata/_edit_use_anchors_ = true
 metadata/_edit_lock_ = true
@@ -32,41 +33,40 @@ offset_right = 859.0
 offset_bottom = 670.0
 metadata/_edit_lock_ = true
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1575589423]
+[node name="TextureRect" type="TextureRect" parent="BGPanel" unique_id=423605268]
+layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.2795139
-anchor_top = 0.20524691
-anchor_right = 0.7039931
-anchor_bottom = 0.37654322
-offset_bottom = -1.5258789e-05
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/default_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/normal_font_size = 80
-bbcode_enabled = true
-text = "MENU"
-fit_content = true
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
+anchor_left = -0.109000005
+anchor_top = -0.26000002
+anchor_right = 1.0550001
+anchor_bottom = 0.99300003
+offset_left = 10.002003
+offset_top = -0.11999512
+offset_right = 10.209961
+offset_bottom = -0.23400879
+texture = ExtResource("4_lbsjb")
+expand_mode = 1
 
-[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=707968033]
-offset_left = 312.0
-offset_top = 247.0
-offset_right = 816.0
-offset_bottom = 647.0
-
-[node name="Container" type="VBoxContainer" parent="ScrollContainer" unique_id=2073125564]
-layout_mode = 2
+[node name="Container" type="VBoxContainer" parent="." unique_id=2073125564]
+anchors_preset = -1
+anchor_left = 0.2597153
+anchor_top = 0.26834568
+anchor_right = 0.7335069
+anchor_bottom = 0.78200006
+offset_left = -0.1920166
+offset_top = 0.11199951
+offset_right = -11.0
+offset_bottom = 0.26394653
 size_flags_horizontal = 3
 size_flags_vertical = 3
 metadata/_edit_use_anchors_ = true
 
 [node name="EndGame" type="Button" parent="." unique_id=1209407672]
-offset_left = 840.0
-offset_top = 556.0
-offset_right = 1121.0
-offset_bottom = 626.0
+modulate = Color(1, 1, 1, 0)
+offset_left = 720.0
+offset_top = 592.0
+offset_right = 835.0
+offset_bottom = 623.0
 text = "END GAME"
 
 [connection signal="pressed" from="EndGame" to="." method="_on_end_game_pressed"]

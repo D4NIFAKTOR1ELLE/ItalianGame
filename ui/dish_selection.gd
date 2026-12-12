@@ -1,6 +1,6 @@
 extends CanvasLayer
 
-@onready var container: VBoxContainer = $ScrollContainer/Container
+@onready var container: VBoxContainer = $Container
 
 var dishes: Array[String]
 var menu_count: int = 3
