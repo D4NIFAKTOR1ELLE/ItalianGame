@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://bytr1dsg0ft2g" path="res://ui/script/control_hint.gd" id="1_k0sq5"]
 [ext_resource type="Texture2D" uid="uid://cxp62lsm01k1p" path="res://assets/img/UI/Flag.png" id="2_7u2td"]
-[ext_resource type="Texture2D" path="res://assets/img/dishes/Cibo vero (1).jpg" id="2_k0sq5"]
 
 [node name="ControlHint" type="CanvasLayer" unique_id=907200057]
 layer = 2
@@ -65,6 +64,5 @@ offset_left = -345.808
 offset_top = -9.0
 offset_right = 350.456
 offset_bottom = -1.0
-texture = ExtResource("2_k0sq5")
 expand_mode = 1
 stretch_mode = 5

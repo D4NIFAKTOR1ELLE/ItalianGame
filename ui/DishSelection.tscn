@@ -65,10 +65,10 @@ metadata/_edit_use_anchors_ = true
 
 [node name="Container" type="VBoxContainer" parent="." unique_id=2073125564]
 anchors_preset = -1
-anchor_left = 0.36328125
+anchor_left = 0.35078126
 anchor_top = 0.38194445
-anchor_right = 0.80078125
-anchor_bottom = 0.8958333
+anchor_right = 0.81328124
+anchor_bottom = 0.98194444
 size_flags_horizontal = 3
 size_flags_vertical = 3
 metadata/_edit_use_anchors_ = true

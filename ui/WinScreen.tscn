@@ -36,8 +36,6 @@ grow_vertical = 2
 theme_override_constants/line_separation = 13
 theme_override_font_sizes/normal_font_size = 70
 bbcode_enabled = true
-text = "FINAL SCORE: 0000000
-[font_size=50][color=yellow]Golden Onion[/color] certified![/font_size]"
 fit_content = true
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true

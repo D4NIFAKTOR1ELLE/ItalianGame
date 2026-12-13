@@ -51,7 +51,6 @@ func game_over() -> void:
 
 func finish_game() -> void:
 	var win_screen: CanvasLayer = Globals.win_screen.instantiate()
-	win_screen.final_score = score
 	
 	add_child(win_screen)
 
