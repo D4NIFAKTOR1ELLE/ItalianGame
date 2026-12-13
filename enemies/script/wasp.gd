@@ -47,7 +47,7 @@ func sting() -> void:
 	if Game.hand.overlaps_body(self):
 		Game.hand.stun()
 	
-	await get_tree().create_timer(0.2).timeout
+	await get_tree().create_timer(0.3).timeout
 	
 	if !dying:
 		sprite.play("Idle")

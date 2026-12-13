@@ -29,7 +29,13 @@ func session_start() -> void:
 	food.sprite.texture = dish_resource.image
 	food.init()
 	#Max difficulty would be every half sec, min difficulty is 2.5
-	spawn_timer.wait_time = (6 - dish_resource.difficulty) / 1
+	
+	if dish_resource.difficulty > 3:
+		spawn_timer.wait_time = (6 - dish_resource.difficulty) / 1
+	else:
+		spawn_timer.wait_time = (((6 - dish_resource.difficulty) / 2) - 0.5)
+	
+	
 	
 	session_end_timer.start()
 	spawn_timer.start()

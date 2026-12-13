@@ -35,7 +35,7 @@ func stun() -> void:
 	
 	set_physics_process(false)
 	
-	await get_tree().create_timer(3).timeout
+	await get_tree().create_timer(2).timeout
 	
 	sprite.self_modulate = Color.WHITE
 	set_physics_process(true)

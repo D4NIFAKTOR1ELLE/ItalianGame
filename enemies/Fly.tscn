@@ -45,7 +45,9 @@ animations = [{
 collision_mask = 2
 motion_mode = 1
 script = ExtResource("1_3nq01")
-Max_speed = 180.0
+Health = 20
+Max_speed = 360.0
+Acceleration = 760.0
 food_damage_inflicted = 5
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
 

@@ -43,6 +43,7 @@ animations = [{
 [node name="Tourist" type="CharacterBody2D" unique_id=1291573450]
 collision_mask = 2
 script = ExtResource("1_x23w1")
+Health = 20
 Max_speed = 180.0
 food_damage_inflicted = 10
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
