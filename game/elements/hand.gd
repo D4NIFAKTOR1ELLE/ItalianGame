@@ -7,7 +7,6 @@ class_name Hand
 
 var locked: bool = false
 
-
 func _physics_process(_delta: float) -> void:
 	global_position = get_global_mouse_position()
 
@@ -23,6 +22,7 @@ func slap() -> void:
 
 	set_collision_mask_value(1, true)
 	sprite.play("Slap")
+	$Slap.play("Slap")
 	
 	await get_tree().create_timer(0.3).timeout
 	

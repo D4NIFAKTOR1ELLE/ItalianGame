@@ -22,14 +22,10 @@ grow_vertical = 2
 
 [node name="BG" type="TextureRect" parent="." unique_id=1704702505]
 anchors_preset = -1
-anchor_left = 0.342
-anchor_top = -0.55246896
-anchor_right = 0.9644097
-anchor_bottom = -0.55246896
-offset_left = -151.98401
-offset_top = 367.99988
-offset_right = -162.0
-offset_bottom = 1005.9999
+anchor_left = 0.153125
+anchor_top = -0.018055556
+anchor_right = 0.8703125
+anchor_bottom = 1.3138889
 theme = ExtResource("2_tkj42")
 texture = ExtResource("3_ys8tm")
 expand_mode = 1
@@ -38,10 +34,14 @@ metadata/_edit_use_anchors_ = true
 
 [node name="Scroll" type="ScrollContainer" parent="." unique_id=1511497647]
 anchors_preset = -1
-anchor_left = 0.39930555
+anchor_left = 0.3938368
 anchor_top = 0.28858024
-anchor_right = 0.6328125
-anchor_bottom = 0.61419755
+anchor_right = 0.653993
+anchor_bottom = 0.6441358
+offset_left = -15.1111145
+offset_top = 55.22223
+offset_right = -15.111084
+offset_bottom = 55.22223
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme = SubResource("Theme_ys8tm")
@@ -51,29 +51,32 @@ metadata/_edit_use_anchors_ = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
+metadata/_edit_lock_ = true
 
 [node name="ScoreTally" type="RichTextLabel" parent="Scroll/HBox" unique_id=1711984558]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.42352942, 0.21176471, 0.15294118, 1)
+metadata/_edit_lock_ = true
 
 [node name="Price" type="RichTextLabel" parent="Scroll/HBox" unique_id=1115265412]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.42352942, 0.21176471, 0.15294118, 1)
 horizontal_alignment = 2
+metadata/_edit_lock_ = true
 
 [node name="TotalScore" type="Label" parent="." unique_id=1566776335]
 anchors_preset = -1
-anchor_left = 0.483
-anchor_top = 0.71000004
-anchor_right = 0.633
-anchor_bottom = 0.76500005
-offset_left = -0.41601563
-offset_top = -0.08001709
-offset_right = -0.21600342
-offset_bottom = 0.27996826
+anchor_left = 0.4515625
+anchor_top = 0.88472223
+anchor_right = 0.6890625
+anchor_bottom = 1.0402777
+offset_right = -6.1035156e-05
+offset_bottom = 6.1035156e-05
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0.04755766, 0.047557645, 0.047557645, 1)
-theme_override_font_sizes/font_size = 23
+theme_override_font_sizes/font_size = 38
 text = "000000000"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -99,10 +102,10 @@ metadata/_edit_use_anchors_ = true
 
 [node name="ReturnToStart" type="Button" parent="." unique_id=1617985796]
 anchors_preset = -1
-anchor_left = 0.3940972
-anchor_top = 0.8796296
-anchor_right = 0.6380208
-anchor_bottom = 0.9367284
+anchor_left = 0.71875
+anchor_top = 0.8208333
+anchor_right = 0.9632813
+anchor_bottom = 0.9388889
 text = "RETURN TO START"
 metadata/_edit_use_anchors_ = true
 

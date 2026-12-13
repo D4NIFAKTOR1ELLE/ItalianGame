@@ -55,8 +55,4 @@ layout_mode = 2
 size_flags_vertical = 3
 text = "RETURN TO START"
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1102416183]
-volume_db = -17.175
-autoplay = true
-
 [connection signal="pressed" from="Options/ReturnToStart" to="." method="_on_return_to_start_pressed"]
