@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://1e4kgqn6uy0a" path="res://enemies/script/italian.gd" id="1_pf26q"]
 [ext_resource type="Texture2D" uid="uid://cedqt7eahjmba" path="res://assets/img/enemies/italian.png" id="2_v8ctw"]
+[ext_resource type="AudioStream" uid="uid://bt1ioq40qnioj" path="res://assets/se/Italian Death.wav" id="3_48h04"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_48h04"]
 atlas = ExtResource("2_v8ctw")
@@ -48,7 +49,7 @@ animations = [{
 collision_mask = 2
 motion_mode = 1
 script = ExtResource("1_pf26q")
-Health = 60
+Health = 30
 Max_speed = 300.0
 food_damage_inflicted = 30
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
@@ -62,5 +63,8 @@ animation = &"Idle"
 shape = SubResource("RectangleShape2D_tqoqo")
 
 [node name="AttackTimer" type="Timer" parent="." unique_id=194396910]
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=909989643]
+stream = ExtResource("3_48h04")
 
 [connection signal="timeout" from="AttackTimer" to="." method="attack"]

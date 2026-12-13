@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dni62fr6t7y1c" path="res://enemies/script/wasp.gd" id="1_sliqt"]
 [ext_resource type="Texture2D" uid="uid://61xu21mb67if" path="res://assets/img/enemies/wasp.png" id="2_wylyg"]
+[ext_resource type="AudioStream" uid="uid://cfoijc6cmd8a2" path="res://assets/se/DeathWasp.wav" id="3_nrssv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
 radius = 45.01111
@@ -57,7 +58,6 @@ collision_mask = 2
 motion_mode = 1
 script = ExtResource("1_sliqt")
 movement_length = 0.5
-Health = 20
 Max_speed = 280.0
 food_damage_inflicted = 3
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
@@ -72,5 +72,8 @@ autoplay = "Idle"
 
 [node name="FlightTimer" type="Timer" parent="." unique_id=1372112980]
 autostart = true
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=484995759]
+stream = ExtResource("3_nrssv")
 
 [connection signal="timeout" from="FlightTimer" to="." method="_on_flight_timer_timeout"]
