@@ -23,6 +23,7 @@ func slap() -> void:
 
 	set_collision_mask_value(1, true)
 	sprite.play("Slap")
+	$Sound.play()
 	$Slap.play("Slap")
 	
 	await get_tree().create_timer(0.3).timeout
