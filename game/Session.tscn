@@ -68,6 +68,8 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_bolyo"]
+
 [node name="Session" type="Node" unique_id=900972186]
 script = ExtResource("1_br7j3")
 session_time = 75.0
@@ -161,6 +163,7 @@ script = ExtResource("4_xfn38")
 [node name="Collision" type="CollisionShape2D" parent="Food" unique_id=924302940]
 position = Vector2(-2, 1)
 shape = SubResource("CircleShape2D_bolyo")
+metadata/_edit_lock_ = true
 
 [node name="Mask" type="AnimatedSprite2D" parent="Food" unique_id=222691110]
 clip_children = 1
@@ -168,14 +171,27 @@ position = Vector2(-1, 0)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_bolyo")
 animation = &"Normal"
+metadata/_edit_lock_ = true
 
 [node name="Sprite" type="Sprite2D" parent="Food/Mask" unique_id=368235743]
 position = Vector2(4.000122, -17.999939)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("4_jnpqr")
+metadata/_edit_lock_ = true
 
 [node name="Enemies" type="Node2D" parent="." unique_id=125145056]
 z_index = 2
+metadata/_edit_lock_ = true
+
+[node name="UI2" type="CanvasLayer" parent="." unique_id=1688909093]
+visible = false
+
+[node name="SessionEnd" type="TextureRect" parent="UI2" unique_id=1509046652]
+offset_left = 296.0
+offset_top = 254.0
+offset_right = 826.0
+offset_bottom = 446.0
+texture = SubResource("PlaceholderTexture2D_bolyo")
 
 [connection signal="timeout" from="SessionEndTimer" to="." method="_on_timer_timeout"]
 [connection signal="timeout" from="SpawnTimer" to="." method="spawn_enemy"]

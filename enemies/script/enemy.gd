@@ -13,6 +13,7 @@ class_name Enemy
 @export var damage_frequency: float = 2.0
 
 @onready var sprite: AnimatedSprite2D = $Sprite
+@onready var sound: AudioStreamPlayer = get_node_or_null("Sound")
 
 var dying: bool = false
 
@@ -47,6 +48,9 @@ func death_anim() -> void:
 	set_physics_process(false)
 	
 	sprite.play("Dead")
+	if sound:
+		sound.play()
+		await sound.finished
 	
 	await get_tree().create_timer(1).timeout
 	create_tween().tween_property(sprite, "self_modulate", Color.TRANSPARENT, 0.2).from(Color.WHITE)

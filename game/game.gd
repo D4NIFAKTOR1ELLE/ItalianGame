@@ -1,6 +1,7 @@
 extends Node
 
 var dish_selection: CanvasLayer
+var game_over_screen: CanvasLayer
 var session: Session
 var hand: Hand
 
@@ -14,6 +15,8 @@ func start_game():
 	dishes = Globals.dish_table.values()
 	dish_selection = Globals.dish_selection.instantiate()
 	add_child(dish_selection)
+	#Transition.fade_out()
+	#await Transition.animplayer.animation_finished
 
 func enter_session(resource: DishRes) -> void:
 	dish_selection.queue_free()
@@ -31,7 +34,7 @@ func leave_session() -> void:
 	add_child(dish_selection)
 
 func game_over() -> void:
-	var game_over_screen = Globals.game_over.instantiate()
+	game_over_screen = Globals.game_over.instantiate()
 	add_child(game_over_screen)
 
 func finish_game() -> void:
@@ -41,12 +44,17 @@ func finish_game() -> void:
 	add_child(end_screen)
 
 func teardown():
+	var start_screen = Globals.start_screen.instantiate()
+	get_tree().root.add_child(start_screen)
+	
+	score = 0
+	dishes_completed = []
+	
 	if dish_selection:
 		dish_selection.queue_free()
 	if session:
 		session.queue_free()
-	score = 0
-	dishes_completed = []
+	if game_over_screen:
+		game_over_screen.queue_free()
+
 	
-	var start_screen = Globals.start_screen.instantiate()
-	get_tree().root.add_child(start_screen)

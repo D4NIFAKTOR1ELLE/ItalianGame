@@ -4,7 +4,7 @@ class_name Session
 
 @export var session_time: float = 90.0
 
-@onready var progress_bar: ProgressBar = $UI/ProgressBar
+@onready var progress_bar: TextureProgressBar = $UI/ProgressBar
 @onready var session_end_timer: Timer = $SessionEndTimer
 @onready var spawn_timer: Timer = $SpawnTimer
 @onready var timer_label: Label = $UI/TimeLabel

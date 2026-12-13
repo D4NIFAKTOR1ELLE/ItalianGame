@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bxqh5kn0lu1yv" path="res://enemies/script/stinkbug.gd" id="1_fh5wg"]
 [ext_resource type="Texture2D" uid="uid://dx0iengwy4c2u" path="res://assets/img/enemies/stinkbug.png" id="2_fh5wg"]
+[ext_resource type="AudioStream" uid="uid://bqgvq08e84ye6" path="res://assets/se/quick_fart.wav" id="3_ut55h"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
 radius = 50.0
@@ -56,11 +57,13 @@ shape = SubResource("CircleShape2D_bolyo")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1913692907]
 sprite_frames = SubResource("SpriteFrames_bolyo")
-animation = &"Dead"
+animation = &"Default"
 autoplay = "Default"
-frame_progress = 1.0
 
 [node name="AttackTimer" type="Timer" parent="." unique_id=1006275925]
 wait_time = 2.0
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=352238757]
+stream = ExtResource("3_ut55h")
 
 [connection signal="timeout" from="AttackTimer" to="." method="_on_attack_timer_timeout"]

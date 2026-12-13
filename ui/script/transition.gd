@@ -2,18 +2,14 @@ extends CanvasLayer
 
 @onready var animplayer: AnimationPlayer = $AnimationPlayer
 
-func _ready():
-	hide()
-	animplayer.speed_scale = 1.8
-
-func fade_in():
+func fade_in() -> void:
 	animplayer.play("fade_in")
 
-func fade_out():
+func fade_out() -> void:
 	animplayer.play("fade_out")
 
-func abrupt_in():
+func abrupt_in() -> void:
 	$Screen.color = Color.BLACK
 
-func abrupt_out():
+func abrupt_out() -> void:
 	$Screen.color = Color.TRANSPARENT
