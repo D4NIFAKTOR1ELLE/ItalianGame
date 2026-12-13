@@ -9,7 +9,7 @@ func fade_out() -> void:
 	animplayer.play("fade_out")
 
 func abrupt_in() -> void:
-	$Screen.color = Color.BLACK
+	$Screen.modulate = Color("#141414")
 
 func abrupt_out() -> void:
-	$Screen.color = Color.TRANSPARENT
+	$Screen.modulate = Color.TRANSPARENT

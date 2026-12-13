@@ -1,20 +1,21 @@
 [gd_scene format=3 uid="uid://6e50iphxju6v"]
 
 [ext_resource type="Script" uid="uid://coytmrr57s8xe" path="res://ui/script/transition.gd" id="1_k0aut"]
+[ext_resource type="Texture2D" uid="uid://cxp62lsm01k1p" path="res://assets/img/UI/Flag.png" id="2_gxqwi"]
 
 [sub_resource type="Animation" id="Animation_bbqhf"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Screen:color")
+tracks/0/path = NodePath("Screen:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Color(0, 0, 0, 0)]
+"values": [Color(0.17, 0.17, 0.17, 0)]
 }
 
 [sub_resource type="Animation" id="Animation_srgsg"]
@@ -23,14 +24,14 @@ length = 0.5
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Screen:color")
+tracks/0/path = NodePath("Screen:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+"values": [Color(0.17, 0.17, 0.17, 0), Color(0.07762889, 0.0776288, 0.07762881, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_4ciay"]
@@ -40,14 +41,14 @@ step = 0.1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Screen:color")
+tracks/0/path = NodePath("Screen:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+"values": [Color(0.078431375, 0.078431375, 0.078431375, 1), Color(0.17, 0.17, 0.17, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_e6xs0"]
@@ -61,14 +62,19 @@ _data = {
 layer = 12
 script = ExtResource("1_k0aut")
 
-[node name="Screen" type="ColorRect" parent="." unique_id=1967690048]
+[node name="Screen" type="TextureRect" parent="." unique_id=42769969]
+modulate = Color(0.17, 0.17, 0.17, 0)
 z_index = 9
-offset_left = -12.0
-offset_top = -8.0
-offset_right = 1164.0
-offset_bottom = 661.0
+anchors_preset = -1
+anchor_left = -0.009375
+anchor_top = -0.011111111
+anchor_right = 1.0085938
+anchor_bottom = 1.0194445
 mouse_filter = 2
-color = Color(0, 0, 0, 0)
+texture = ExtResource("2_gxqwi")
+expand_mode = 1
+stretch_mode = 6
+metadata/_edit_use_anchors_ = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=12456084]
 libraries/ = SubResource("AnimationLibrary_e6xs0")

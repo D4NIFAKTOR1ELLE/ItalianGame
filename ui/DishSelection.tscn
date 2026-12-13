@@ -2,13 +2,18 @@
 
 [ext_resource type="Script" uid="uid://c0aav1ee4o6o0" path="res://ui/dish_selection.gd" id="1_lbsjb"]
 [ext_resource type="Theme" uid="uid://67pcyqoapf05" path="res://ui/theme/ui_default.tres" id="2_pttcu"]
+[ext_resource type="Texture2D" uid="uid://bb1gbbigf8xlu" path="res://assets/img/background_2.jpg" id="3_dqgfy"]
 [ext_resource type="Texture2D" uid="uid://cubdsfc5dsujv" path="res://assets/img/UI/Interior.png" id="3_lbsjb"]
-[ext_resource type="Texture2D" uid="uid://creioubjblr02" path="res://assets/img/UI/DishSelect.jpg" id="4_lbsjb"]
+[ext_resource type="Texture2D" uid="uid://kfwectmm7pgm" path="res://assets/img/UI/dish_select_textless.jpg" id="5_dqgfy"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ga3jr"]
+blend_mode = 4
 
 [node name="DishSelection" type="CanvasLayer" unique_id=39087477]
 script = ExtResource("1_lbsjb")
 
 [node name="BG" type="TextureRect" parent="." unique_id=1147661286]
+self_modulate = Color(1, 1, 1, 0.5019608)
 anchors_preset = -1
 anchor_left = -0.011284722
 anchor_top = -0.013888889
@@ -17,43 +22,55 @@ anchor_bottom = 1.0231482
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_pttcu")
+texture = ExtResource("3_dqgfy")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="BG2" type="TextureRect" parent="." unique_id=492929771]
+self_modulate = Color(1, 1, 1, 0.33333334)
+material = SubResource("CanvasItemMaterial_ga3jr")
+anchors_preset = -1
+anchor_left = -0.011284722
+anchor_top = -0.16049382
+anchor_right = 1.0095487
+anchor_bottom = 1.1589506
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_pttcu")
 texture = ExtResource("3_lbsjb")
 expand_mode = 1
 metadata/_edit_use_anchors_ = true
-metadata/_edit_lock_ = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1102416183]
 volume_db = -17.175
 autoplay = true
 
-[node name="BGPanel" type="Panel" parent="." unique_id=1152161764]
-offset_left = 281.0
-offset_top = 132.0
-offset_right = 859.0
-offset_bottom = 670.0
-metadata/_edit_lock_ = true
-
-[node name="TextureRect" type="TextureRect" parent="BGPanel" unique_id=423605268]
-layout_mode = 1
+[node name="TextureRect" type="TextureRect" parent="." unique_id=423605268]
 anchors_preset = -1
-anchor_left = -0.0916955
-anchor_top = -0.28624535
-anchor_right = 1.1245675
-anchor_bottom = 1.0055763
-texture = ExtResource("4_lbsjb")
+anchor_left = 0.11608887
+anchor_top = 0.023350695
+anchor_right = 0.8654541
+anchor_bottom = 1.4867188
+offset_left = -479.59375
+offset_top = -526.8125
+offset_right = 479.59375
+offset_bottom = 526.8125
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("5_dqgfy")
 expand_mode = 1
+stretch_mode = 5
 metadata/_edit_use_anchors_ = true
+metadata/_edit_lock_ = true
 
 [node name="Container" type="VBoxContainer" parent="." unique_id=2073125564]
 anchors_preset = -1
-anchor_left = 0.2597153
-anchor_top = 0.26834568
-anchor_right = 0.7335069
-anchor_bottom = 0.78200006
-offset_left = -0.1920166
-offset_top = 0.11199951
-offset_right = -11.0
-offset_bottom = 0.26394653
+anchor_left = 0.271875
+anchor_top = 0.38194445
+anchor_right = 0.709375
+anchor_bottom = 0.8958333
 size_flags_horizontal = 3
 size_flags_vertical = 3
 metadata/_edit_use_anchors_ = true
@@ -65,5 +82,20 @@ offset_top = 592.0
 offset_right = 835.0
 offset_bottom = 623.0
 text = "END GAME"
+
+[node name="Label" type="Label" parent="." unique_id=1612532753]
+modulate = Color(0.20367002, 0.13019998, 0.62, 1)
+anchors_preset = -1
+anchor_left = 0.36328125
+anchor_top = 0.25138888
+anchor_right = 0.6148437
+anchor_bottom = 0.3472222
+offset_top = 1.5258789e-05
+offset_bottom = 1.5258789e-05
+theme_override_font_sizes/font_size = 65
+text = "Cibo Vero"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [connection signal="pressed" from="EndGame" to="." method="_on_end_game_pressed"]

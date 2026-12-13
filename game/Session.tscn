@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://04p4wgy6ooxq" path="res://assets/img/dishes/lasagna.png" id="4_jnpqr"]
 [ext_resource type="Script" uid="uid://yvygyceyumqg" path="res://game/food.gd" id="4_xfn38"]
 [ext_resource type="Texture2D" uid="uid://c12v2ymcq8ywj" path="res://assets/img/food_mask.png" id="6_tqoqo"]
+[ext_resource type="Texture2D" uid="uid://bpg04deegh3mo" path="res://assets/img/UI/session_win.png" id="8_ga3jr"]
 
 [sub_resource type="Gradient" id="Gradient_0yjf3"]
 colors = PackedColorArray(0.6, 0.4022, 0.324, 1, 0.44, 0.29494667, 0.23759998, 1)
@@ -15,7 +16,7 @@ colors = PackedColorArray(0.6, 0.4022, 0.324, 1, 0.44, 0.29494667, 0.23759998, 1
 gradient = SubResource("Gradient_0yjf3")
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bolyo"]
-radius = 227.17834
+radius = 250.07199
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0yjf3"]
 atlas = ExtResource("6_tqoqo")
@@ -68,8 +69,6 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_bolyo"]
-
 [node name="Session" type="Node" unique_id=900972186]
 script = ExtResource("1_br7j3")
 session_time = 75.0
@@ -79,42 +78,41 @@ layer = -2
 
 [node name="Parallax2D" type="Parallax2D" parent="UI" unique_id=1995758502]
 z_index = -1
-repeat_size = Vector2(1159, 657)
+repeat_size = Vector2(1289, 731)
 autoscroll = Vector2(50, 50)
 repeat_times = 4
 
 [node name="PaperBackground" type="TextureRect" parent="UI/Parallax2D" unique_id=589646061]
 self_modulate = Color(1, 1, 0.8627451, 1)
 anchors_preset = -1
-offset_right = 1159.0
-offset_bottom = 657.0
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 1287.0
+offset_bottom = 729.0
 mouse_filter = 2
 texture = ExtResource("2_xfn38")
 expand_mode = 1
-metadata/_edit_use_anchors_ = true
 
 [node name="ProgressBar" type="TextureProgressBar" parent="UI" unique_id=732668834]
 anchors_preset = -1
 anchor_left = 0.072916664
-anchor_top = 0.083333336
-anchor_right = 1.6744791
-anchor_bottom = 1.4074074
-offset_right = -880.0
-offset_bottom = -848.0
+anchor_top = 0.07361111
+anchor_right = 0.9164063
+anchor_bottom = 0.08888889
 mouse_filter = 2
 max_value = 75.0
 step = 0.1
 nine_patch_stretch = true
 texture_under = SubResource("GradientTexture1D_bolyo")
 texture_progress = ExtResource("3_0yjf3")
+metadata/_edit_use_anchors_ = true
 
 [node name="SessionLabel" type="Label" parent="UI" unique_id=818779834]
 anchors_preset = -1
 anchor_left = 0.37868917
-anchor_top = 0.024691358
+anchor_top = 0.017746914
 anchor_right = 0.6059028
-anchor_bottom = 0.07407406
-offset_bottom = 2.0000076
+anchor_bottom = 0.069907404
 theme_override_colors/font_color = Color(1, 0.2901961, 0.27058825, 1)
 theme_override_font_sizes/font_size = 24
 text = "SESSION TIMEOUT"
@@ -125,11 +123,11 @@ metadata/_edit_use_anchors_ = true
 [node name="TimeLabel" type="Label" parent="UI" unique_id=2028198633]
 anchors_preset = -1
 anchor_left = 0.3793403
-anchor_top = 0.094135806
+anchor_top = 0.08719136
 anchor_right = 0.60655385
-anchor_bottom = 0.1712963
+anchor_bottom = 0.17608024
 theme_override_colors/font_color = Color(1, 0.2901961, 0.27058825, 1)
-theme_override_font_sizes/font_size = 36
+theme_override_font_sizes/font_size = 46
 text = "00:00"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -161,37 +159,37 @@ priority = -1
 script = ExtResource("4_xfn38")
 
 [node name="Collision" type="CollisionShape2D" parent="Food" unique_id=924302940]
-position = Vector2(-2, 1)
+position = Vector2(63, 38)
 shape = SubResource("CircleShape2D_bolyo")
-metadata/_edit_lock_ = true
 
 [node name="Mask" type="AnimatedSprite2D" parent="Food" unique_id=222691110]
 clip_children = 1
-position = Vector2(-1, 0)
+position = Vector2(63, 43)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_bolyo")
 animation = &"Normal"
-metadata/_edit_lock_ = true
 
 [node name="Sprite" type="Sprite2D" parent="Food/Mask" unique_id=368235743]
-position = Vector2(4.000122, -17.999939)
-scale = Vector2(0.8, 0.8)
+position = Vector2(5.999939, -24.000008)
+scale = Vector2(0.9, 0.9)
 texture = ExtResource("4_jnpqr")
-metadata/_edit_lock_ = true
 
 [node name="Enemies" type="Node2D" parent="." unique_id=125145056]
 z_index = 2
-metadata/_edit_lock_ = true
 
 [node name="UI2" type="CanvasLayer" parent="." unique_id=1688909093]
-visible = false
 
 [node name="SessionEnd" type="TextureRect" parent="UI2" unique_id=1509046652]
-offset_left = 296.0
-offset_top = 254.0
-offset_right = 826.0
-offset_bottom = 446.0
-texture = SubResource("PlaceholderTexture2D_bolyo")
+modulate = Color(1, 1, 1, 0)
+offset_left = 278.0
+offset_top = 269.0
+offset_right = 982.0
+offset_bottom = 461.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("8_ga3jr")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_lock_ = true
 
 [connection signal="timeout" from="SessionEndTimer" to="." method="_on_timer_timeout"]
 [connection signal="timeout" from="SpawnTimer" to="." method="spawn_enemy"]

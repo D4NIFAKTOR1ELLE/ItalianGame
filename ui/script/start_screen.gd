@@ -1,8 +1,8 @@
 extends CanvasLayer
 
 func _on_start_pressed() -> void:
-	Game.start_game()
-	#Transition.fade_in()
-	#await Transition.animplayer.animation_finished
+	Transition.fade_in()
+	await Transition.animplayer.animation_finished
 	
+	Game.start_game()
 	queue_free()

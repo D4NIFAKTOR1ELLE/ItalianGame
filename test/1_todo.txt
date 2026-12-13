@@ -2,15 +2,10 @@ TODO
 
 MAIN
 - Put Music/Sound effects into games
-- Screen transitions
 - Fix tourist incoming from left
 - Different tourist graphics
-- Missing win/close sequence image
-- Add animations
-
-- Add text for end of session (win/game over)
+- Slap anim
 - Adjust spawn timings (Make them weighted?)
-- Bigger screen? (Smaller dish)
 - Score display on DishSelection
 - Round display on DishSelection and transition to WinScreen after 5 rounds
 
