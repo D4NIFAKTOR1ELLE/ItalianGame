@@ -43,20 +43,22 @@ anchor_top = 0.18852459
 anchor_right = 0.45268542
 anchor_bottom = 0.5163934
 theme_override_colors/font_color = Color(0.16099998, 0.23344998, 0.35, 1)
-theme_override_font_sizes/font_size = 23
+theme_override_font_sizes/font_size = 38
 text = "[NAME]"
 metadata/_edit_use_anchors_ = true
 
 [node name="DishDescription" type="Label" parent="." unique_id=1558625556]
+custom_maximum_size = Vector2(214, -1)
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.040920712
-anchor_top = 0.44262293
+anchor_top = 0.48688525
 anchor_right = 0.5345268
-anchor_bottom = 1.0327868
+anchor_bottom = 1.0770491
+offset_right = -0.4444275
 theme_override_colors/font_color = Color(0.16099998, 0.23344998, 0.35, 1)
 theme_override_fonts/font = SubResource("FontVariation_bd7ia")
-theme_override_font_sizes/font_size = 13
+theme_override_font_sizes/font_size = 18
 text = "[DESCRIPTION]"
 vertical_alignment = 1
 autowrap_mode = 2

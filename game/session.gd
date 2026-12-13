@@ -12,6 +12,8 @@ class_name Session
 @onready var food: Food = $Food
 @onready var enemy_root: Node = $Enemies
 
+@onready var session_sign: TextureRect = $UI2/SessionEnd
+
 var dish_resource: DishRes
 var base_rect: Rect2
 var sides: Array[Vector2] = []
@@ -34,6 +36,11 @@ func session_start() -> void:
 
 func session_finish() -> void:
 	session_end_timer.stop()
+	await get_tree().create_timer(0.5).timeout
+	session_sign.texture = load("res://assets/img/UI/session_win.png")
+	create_tween().set_parallel(true).tween_property(session_sign, "modulate", Color.WHITE, 0.5).from(Color.TRANSPARENT)
+	create_tween().set_parallel(true).tween_property(session_sign, "scale", Vector2(1, 1), 0.7).from(Vector2(1.4, 1.4))
+	await get_tree().create_timer(2).timeout
 	Game.leave_session()
 
 func create_spawn_field() -> void:
@@ -87,9 +94,16 @@ func pull_random_point() -> Vector2:
 
 func game_over() -> void:
 	enemy_root.process_mode = Node.PROCESS_MODE_DISABLED
-	await get_tree().create_timer(2).timeout
 	spawn_timer.stop()
 	session_end_timer.stop()
+
+	await get_tree().create_timer(0.5).timeout
+	session_sign.texture = load("res://assets/img/UI/session_lost.png")
+	create_tween().set_parallel(true).tween_property(session_sign, "modulate", Color.WHITE, 0.5).from(Color.TRANSPARENT)
+	create_tween().set_parallel(true).tween_property(session_sign, "scale", Vector2(1, 1), 0.7).from(Vector2(1.4, 1.4))
+
+	await get_tree().create_timer(2).timeout
+
 	Game.game_over()
 
 func final_screen() -> void:
