@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://cxq0btv3whq5q" path="res://ui/script/end_screen.gd" id="1_tkj42"]
 [ext_resource type="Theme" uid="uid://67pcyqoapf05" path="res://ui/theme/ui_default.tres" id="2_tkj42"]
 [ext_resource type="Texture2D" uid="uid://bflqnpxcjyf7n" path="res://assets/img/UI/Reciept.png" id="3_ys8tm"]
+[ext_resource type="StyleBox" uid="uid://13vhuhw38cks" path="res://ui/theme/button_default.tres" id="4_jqfjn"]
+[ext_resource type="StyleBox" uid="uid://db08qn5p42us" path="res://ui/theme/button_default_pressed.tres" id="5_pd65k"]
+[ext_resource type="StyleBox" uid="uid://cpnwsykx48pmm" path="res://ui/theme/button_default_hover.tres" id="6_w0cyw"]
 
 [sub_resource type="Theme" id="Theme_ys8tm"]
 RichTextLabel/constants/line_separation = 10
@@ -72,8 +75,10 @@ anchor_left = 0.4515625
 anchor_top = 0.88472223
 anchor_right = 0.6890625
 anchor_bottom = 1.0402777
-offset_right = -6.1035156e-05
-offset_bottom = 6.1035156e-05
+offset_left = -5.0
+offset_top = -3.0
+offset_right = -5.000061
+offset_bottom = -2.999939
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0.04755766, 0.047557645, 0.047557645, 1)
 theme_override_font_sizes/font_size = 38
@@ -106,6 +111,9 @@ anchor_left = 0.71875
 anchor_top = 0.8208333
 anchor_right = 0.9632813
 anchor_bottom = 0.9388889
+theme_override_styles/normal = ExtResource("4_jqfjn")
+theme_override_styles/pressed = ExtResource("5_pd65k")
+theme_override_styles/hover = ExtResource("6_w0cyw")
 text = "RETURN TO START"
 metadata/_edit_use_anchors_ = true
 

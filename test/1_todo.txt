@@ -1,14 +1,3 @@
 TODO
 
-MAIN
-- Put Music/Sound effects into games
-- Fix tourist incoming from left
-- Adjust spawn timings (Make them weighted?)
-- Score display on DishSelection
-- Round display on DishSelection and transition to WinScreen after 5 rounds
-- Win/Loss screen (We fukd up sory)
-- Flea man
 - Fix text overflow on dishes
-
-OPTIONAL
-- Running from cops minigame on failure/game over state

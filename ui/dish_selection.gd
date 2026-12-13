@@ -42,4 +42,4 @@ func forward_dishes(resource: DishRes):
 	Game.dishes = dishes
 
 func _on_end_game_pressed() -> void:
-	Game.finish_game()
+	Game.finish_game_early()
