@@ -2,12 +2,16 @@
 
 [ext_resource type="Script" uid="uid://dbkeyd5tk7jhx" path="res://ui/game_over.gd" id="1_s2b5w"]
 [ext_resource type="Theme" uid="uid://67pcyqoapf05" path="res://ui/theme/ui_default.tres" id="2_xrird"]
+[ext_resource type="Texture2D" uid="uid://c5jbkacyk1n11" path="res://assets/img/UI/loss_screen.png" id="3_0m856"]
+[ext_resource type="StyleBox" uid="uid://13vhuhw38cks" path="res://ui/theme/button_default.tres" id="4_upu5a"]
+[ext_resource type="StyleBox" uid="uid://db08qn5p42us" path="res://ui/theme/button_default_pressed.tres" id="5_nrwbl"]
+[ext_resource type="StyleBox" uid="uid://cpnwsykx48pmm" path="res://ui/theme/button_default_hover.tres" id="6_1lv5o"]
 
 [node name="GameOver" type="CanvasLayer" unique_id=39087477]
 layer = 4
 script = ExtResource("1_s2b5w")
 
-[node name="BG" type="ColorRect" parent="." unique_id=424286938]
+[node name="BG" type="TextureRect" parent="." unique_id=727653195]
 anchors_preset = -1
 anchor_left = -0.011284722
 anchor_top = -0.013888889
@@ -16,43 +20,22 @@ anchor_bottom = 1.0231482
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_xrird")
-color = Color(0, 0, 0, 1)
-metadata/_edit_use_anchors_ = true
+texture = ExtResource("3_0m856")
+expand_mode = 1
+stretch_mode = 5
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1575589423]
+[node name="ReturnToStart" type="Button" parent="." unique_id=1857748556]
 anchors_preset = -1
-anchor_left = 0.17091836
-anchor_top = 0.07440476
-anchor_right = 0.87754035
-anchor_bottom = 0.5654762
-offset_left = -8.897949
-offset_top = -7.214287
-offset_right = -8.897949
-offset_bottom = 4.5714417
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/normal_font_size = 80
-bbcode_enabled = true
-text = "WE FUK'D UP
-
-Sory : ("
-fit_content = true
-horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
-
-[node name="Options" type="VBoxContainer" parent="." unique_id=44366574]
-anchors_preset = -1
-anchor_left = 0.41666666
-anchor_top = 0.7592593
-anchor_right = 0.625
-anchor_bottom = 0.8765432
-offset_top = -3.0517578e-05
-metadata/_edit_use_anchors_ = true
-
-[node name="ReturnToStart" type="Button" parent="Options" unique_id=1857748556]
-layout_mode = 2
+anchor_left = 0.078125
+anchor_top = 0.7625
+anchor_right = 0.390625
+anchor_bottom = 0.92638886
 size_flags_vertical = 3
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = ExtResource("4_upu5a")
+theme_override_styles/pressed = ExtResource("5_nrwbl")
+theme_override_styles/hover = ExtResource("6_1lv5o")
 text = "RETURN TO START"
+metadata/_edit_use_anchors_ = true
 
-[connection signal="pressed" from="Options/ReturnToStart" to="." method="_on_return_to_start_pressed"]
+[connection signal="pressed" from="ReturnToStart" to="." method="_on_return_to_start_pressed"]

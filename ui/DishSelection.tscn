@@ -5,6 +5,9 @@
 [ext_resource type="Texture2D" uid="uid://bb1gbbigf8xlu" path="res://assets/img/background_2.jpg" id="3_dqgfy"]
 [ext_resource type="Texture2D" uid="uid://cubdsfc5dsujv" path="res://assets/img/UI/Interior.png" id="3_lbsjb"]
 [ext_resource type="Texture2D" uid="uid://kfwectmm7pgm" path="res://assets/img/UI/dish_select_textless.jpg" id="5_dqgfy"]
+[ext_resource type="StyleBox" uid="uid://13vhuhw38cks" path="res://ui/theme/button_default.tres" id="6_uqva5"]
+[ext_resource type="StyleBox" uid="uid://db08qn5p42us" path="res://ui/theme/button_default_pressed.tres" id="7_cadxv"]
+[ext_resource type="StyleBox" uid="uid://cpnwsykx48pmm" path="res://ui/theme/button_default_hover.tres" id="8_7tx73"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ga3jr"]
 blend_mode = 4
@@ -43,9 +46,9 @@ metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=423605268]
 anchors_preset = -1
-anchor_left = 0.11608887
+anchor_left = 0.20749512
 anchor_top = 0.023350695
-anchor_right = 0.8654541
+anchor_right = 0.95686036
 anchor_bottom = 1.4867188
 offset_left = -479.59375
 offset_top = -526.8125
@@ -59,13 +62,12 @@ texture = ExtResource("5_dqgfy")
 expand_mode = 1
 stretch_mode = 5
 metadata/_edit_use_anchors_ = true
-metadata/_edit_lock_ = true
 
 [node name="Container" type="VBoxContainer" parent="." unique_id=2073125564]
 anchors_preset = -1
-anchor_left = 0.271875
+anchor_left = 0.36328125
 anchor_top = 0.38194445
-anchor_right = 0.709375
+anchor_right = 0.80078125
 anchor_bottom = 0.8958333
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -73,19 +75,24 @@ metadata/_edit_use_anchors_ = true
 
 [node name="EndGame" type="Button" parent="." unique_id=1209407672]
 anchors_preset = -1
-anchor_left = 0.803125
-anchor_top = 0.8736111
-anchor_right = 0.9875
-anchor_bottom = 0.9597222
+anchor_left = 0.02890625
+anchor_top = 0.80694443
+anchor_right = 0.2609375
+anchor_bottom = 0.9444444
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_font_sizes/font_size = 35
+theme_override_styles/normal = ExtResource("6_uqva5")
+theme_override_styles/pressed = ExtResource("7_cadxv")
+theme_override_styles/hover = ExtResource("8_7tx73")
 text = "END GAME"
 metadata/_edit_use_anchors_ = true
 
 [node name="Label" type="Label" parent="." unique_id=1612532753]
 modulate = Color(0.20367002, 0.13019998, 0.62, 1)
 anchors_preset = -1
-anchor_left = 0.36328125
+anchor_left = 0.4546875
 anchor_top = 0.25138888
-anchor_right = 0.6148437
+anchor_right = 0.70625
 anchor_bottom = 0.3472222
 offset_top = 1.5258789e-05
 offset_bottom = 1.5258789e-05
@@ -93,6 +100,52 @@ theme_override_font_sizes/font_size = 65
 text = "Cibo Vero"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1035259235]
+anchors_preset = -1
+anchor_left = 0.03046875
+anchor_top = 0.044444446
+anchor_right = 0.2375
+anchor_bottom = 0.34444445
+theme_override_colors/default_color = Color(0.10183501, 0.06509999, 0.31, 1)
+theme_override_font_sizes/normal_font_size = 34
+text = "COURSES LEFT
+
+
+
+SCORE"
+metadata/_edit_use_anchors_ = true
+metadata/_edit_lock_ = true
+
+[node name="RoundLabel" type="Label" parent="." unique_id=1756504275]
+modulate = Color(0.20367002, 0.13019998, 0.62, 1)
+anchors_preset = -1
+anchor_left = 0.04453125
+anchor_top = 0.10694444
+anchor_right = 0.18125
+anchor_bottom = 0.20277777
+theme_override_font_sizes/font_size = 65
+text = "1 / 5"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=334239218]
+modulate = Color(0.20367002, 0.13019998, 0.62, 1)
+custom_minimum_size = Vector2(220, 64)
+custom_maximum_size = Vector2(220, 261)
+anchors_preset = -1
+anchor_left = 0.04453125
+anchor_top = 0.30694443
+anchor_right = 0.21640626
+anchor_bottom = 0.66944444
+offset_top = 1.5258789e-05
+theme_override_font_sizes/font_size = 65
+text = "444444"
+horizontal_alignment = 1
+autowrap_mode = 1
+text_overrun_behavior = 5
 metadata/_edit_use_anchors_ = true
 
 [connection signal="pressed" from="EndGame" to="." method="_on_end_game_pressed"]

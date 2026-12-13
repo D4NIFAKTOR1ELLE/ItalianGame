@@ -22,8 +22,8 @@ func reveal() -> void:
 	
 	for dish: DishRes in dishes:
 		score_tally.append_text("%s\n" % dish.dish_name.to_upper())
-		price.append_text("%s\n" % (dish.difficulty * 10))
-		$TotalScore.set_text(str(final_score + (dish.difficulty * 10)).lpad(7, "0"))
+		price.append_text("%s\n" % (dish.difficulty * 100))
+		$TotalScore.set_text(str(final_score + (dish.difficulty * 100)).lpad(7, "0"))
 		await get_tree().create_timer(0.3).timeout
 	
 	await get_tree().create_timer(1).timeout

@@ -37,8 +37,6 @@ func session_start() -> void:
 	else:
 		spawn_timer.wait_time = (((6 - dish_resource.difficulty) / 2) - 0.5)
 	
-	
-	
 	session_end_timer.start()
 	spawn_timer.start()
 
@@ -49,6 +47,7 @@ func session_finish() -> void:
 	create_tween().set_parallel(true).tween_property(session_sign, "modulate", Color.WHITE, 0.5).from(Color.TRANSPARENT)
 	create_tween().set_parallel(true).tween_property(session_sign, "scale", Vector2(1, 1), 0.7).from(Vector2(1.4, 1.4))
 	await get_tree().create_timer(2).timeout
+	Game.score = Game.score + (dish_resource.difficulty * 100)
 	Game.leave_session()
 
 func create_spawn_field() -> void:

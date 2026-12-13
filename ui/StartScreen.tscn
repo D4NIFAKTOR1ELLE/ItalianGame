@@ -2,7 +2,10 @@
 
 [ext_resource type="Script" uid="uid://b8r1u5mofr2w4" path="res://ui/script/start_screen.gd" id="1_rte7b"]
 [ext_resource type="Texture2D" uid="uid://c5iuw3l387cnn" path="res://assets/img/UI/start_screen.png" id="2_p5me2"]
+[ext_resource type="StyleBox" uid="uid://13vhuhw38cks" path="res://ui/theme/button_default.tres" id="3_e2gjh"]
 [ext_resource type="AudioStream" uid="uid://dp8nr5x7sf8l6" path="res://assets/se/DoorBell.mp3" id="3_enn3t"]
+[ext_resource type="StyleBox" uid="uid://db08qn5p42us" path="res://ui/theme/button_default_pressed.tres" id="4_63ten"]
+[ext_resource type="StyleBox" uid="uid://cpnwsykx48pmm" path="res://ui/theme/button_default_hover.tres" id="5_n06wy"]
 
 [node name="StartScreen" type="CanvasLayer" unique_id=39087477]
 script = ExtResource("1_rte7b")
@@ -20,11 +23,15 @@ metadata/_edit_use_anchors_ = true
 
 [node name="Start" type="Button" parent="." unique_id=1857748556]
 anchors_preset = -1
-anchor_left = 0.6710069
-anchor_top = 0.33796296
-anchor_right = 0.8784722
-anchor_bottom = 0.45833334
+anchor_left = 0.6585938
+anchor_top = 0.74583334
+anchor_right = 0.9453125
+anchor_bottom = 0.9111111
 size_flags_vertical = 3
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = ExtResource("3_e2gjh")
+theme_override_styles/pressed = ExtResource("4_63ten")
+theme_override_styles/hover = ExtResource("5_n06wy")
 text = "ENTER THE RESTAURANT"
 metadata/_edit_use_anchors_ = true
 

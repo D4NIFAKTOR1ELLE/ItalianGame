@@ -8,6 +8,8 @@ var chosen_candidates: Array
 
 func _ready() -> void:
 	dishes = Game.dishes
+	$RoundLabel.text = "%s / 5" % Game.countdown_to_finish
+	$ScoreLabel.text = str(Game.score)
 	pick_random_dishes()
 
 func pick_random_dishes() -> void:

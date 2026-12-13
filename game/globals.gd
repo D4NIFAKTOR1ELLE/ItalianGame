@@ -6,6 +6,7 @@ var end_screen: PackedScene = preload("res://ui/EndScreen.tscn")
 var game_over: PackedScene = preload("res://ui/GameOver.tscn")
 var dish_selection: PackedScene = preload("res://ui/DishSelection.tscn")
 var session: PackedScene = preload("res://game/Session.tscn")
+var win_screen: PackedScene = preload("res://ui/WinScreen.tscn")
 
 var hand: PackedScene = preload("res://game/elements/Hand.tscn")
 var dish_button: PackedScene = preload("res://ui/components/DishButton.tscn")
