@@ -53,6 +53,7 @@ func finish_game() -> void:
 	var win_screen: CanvasLayer = Globals.win_screen.instantiate()
 	
 	add_child(win_screen)
+	Transition.fade_out()
 
 func finish_game_early() -> void:
 	var end_screen: CanvasLayer = Globals.end_screen.instantiate()
