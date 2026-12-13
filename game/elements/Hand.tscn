@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://d4dek73itxkrr" path="res://assets/img/hand_spritesheet.png" id="2_2k8hv"]
 [ext_resource type="Texture2D" uid="uid://cs7kkg6oa5ind" path="res://assets/img/slap_1.png" id="3_d5a5w"]
 [ext_resource type="Texture2D" uid="uid://cj34a02qvx5gr" path="res://assets/img/slap_2.png" id="4_x8jkl"]
+[ext_resource type="AudioStream" uid="uid://ygd5g0ejcsap" path="res://assets/se/Slap.mp3" id="5_x8jkl"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gurdl"]
 atlas = ExtResource("3_d5a5w")
@@ -43,9 +44,6 @@ animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_d5a5w")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_x8jkl")
 }],
 "loop": 0,
 "name": &"Idle",
@@ -88,5 +86,11 @@ animation = &"Idle"
 [node name="Collision" type="CollisionShape2D" parent="." unique_id=248961926]
 position = Vector2(-0.8333349, -8.75)
 shape = SubResource("RectangleShape2D_fh5wg")
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=1925287242]
+stream = ExtResource("5_x8jkl")
+volume_db = -32.0
+max_polyphony = 4
+bus = &"Hand"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
