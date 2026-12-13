@@ -59,7 +59,8 @@ motion_mode = 1
 script = ExtResource("1_sliqt")
 movement_length = 0.5
 Health = 30
-Max_speed = 280.0
+Max_speed = 160.0
+Acceleration = 260.0
 food_damage_inflicted = 3
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
 

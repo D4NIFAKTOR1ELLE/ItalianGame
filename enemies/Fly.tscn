@@ -48,7 +48,7 @@ script = ExtResource("1_3nq01")
 Health = 20
 Max_speed = 360.0
 Acceleration = 760.0
-food_damage_inflicted = 5
+food_damage_inflicted = 3
 metadata/_custom_type_script = "uid://fqkyoxomue3g"
 
 [node name="Collision" type="CollisionShape2D" parent="." unique_id=225026558]

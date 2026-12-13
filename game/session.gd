@@ -32,6 +32,8 @@ func session_start() -> void:
 	
 	if dish_resource.difficulty > 3:
 		spawn_timer.wait_time = (6 - dish_resource.difficulty) / 1
+	elif dish_resource.difficulty == 3:
+		spawn_timer.wait_time = (((6 - dish_resource.difficulty) / 1.5) - 0.5)
 	else:
 		spawn_timer.wait_time = (((6 - dish_resource.difficulty) / 2) - 0.5)
 	
@@ -77,7 +79,7 @@ func add_spawn_roster() -> void:
 		enemies.append(load(Globals.enemy_table.get("stinkbug")))
 		enemies.append(load(Globals.enemy_table.get("tourist")))
 	
-	if dish_resource.difficulty > 3:
+	if dish_resource.difficulty > 4:
 		#Immediately deletes tourist
 		enemies.pop_back()
 		enemies.append(load(Globals.enemy_table.get("italian")))

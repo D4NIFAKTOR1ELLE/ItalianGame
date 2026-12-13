@@ -20,6 +20,7 @@ func init() -> void:
 	#Comes from left side
 	if randi_range(0, 1) == 0:
 		coming_from_right = false
+		sprite.flip_h = true
 		sprite.offset.x = -220
 		global_position = left_side
 	else:
