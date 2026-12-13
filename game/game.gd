@@ -55,6 +55,12 @@ func finish_game() -> void:
 	
 	add_child(win_screen)
 
+func finish_game_early() -> void:
+	var end_screen: CanvasLayer = Globals.end_screen.instantiate()
+	end_screen.final_score = score
+	
+	add_child(end_screen)
+
 func teardown():
 	Transition.fade_in()
 	await Transition.animplayer.animation_finished
