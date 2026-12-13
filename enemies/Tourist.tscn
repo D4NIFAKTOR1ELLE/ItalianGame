@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d1dfipg1ds4t8" path="res://enemies/script/tourist.gd" id="1_x23w1"]
 [ext_resource type="Texture2D" uid="uid://6a6rjyragsc0" path="res://assets/img/enemies/tourist.png" id="2_te73t"]
+[ext_resource type="AudioStream" uid="uid://b015lsl7abe6l" path="res://assets/se/TouristDeath.wav" id="3_h50tk"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h50tk"]
 atlas = ExtResource("2_te73t")
@@ -57,5 +58,8 @@ animation = &"Idle"
 shape = SubResource("RectangleShape2D_mh2fj")
 
 [node name="AttackTimer" type="Timer" parent="." unique_id=300763528]
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=884439563]
+stream = ExtResource("3_h50tk")
 
 [connection signal="timeout" from="AttackTimer" to="." method="_on_attack_timer_timeout"]

@@ -89,4 +89,6 @@ animation = &"Idle"
 position = Vector2(-0.8333349, -8.75)
 shape = SubResource("RectangleShape2D_fh5wg")
 
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=1736070934]
+
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

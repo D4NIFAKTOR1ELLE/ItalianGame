@@ -5,6 +5,7 @@ class_name Hand
 @onready var sprite: AnimatedSprite2D = $Sprite
 @onready var collision: CollisionShape2D = $Collision
 
+
 var locked: bool = false
 
 func _physics_process(_delta: float) -> void:
