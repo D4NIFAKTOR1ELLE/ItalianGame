@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://h7cqawtuyvdn"]
 
 [ext_resource type="Script" uid="uid://cubfcx204yka1" path="res://ui/script/music.gd" id="1_k75r8"]
+[ext_resource type="AudioStream" uid="uid://uu454amc5k7a" path="res://assets/se/ThemeSong.wav" id="1_rkbtp"]
 
 [node name="Music" type="AudioStreamPlayer" unique_id=1805679924]
+stream = ExtResource("1_rkbtp")
+volume_db = 1.0
+autoplay = true
 script = ExtResource("1_k75r8")
