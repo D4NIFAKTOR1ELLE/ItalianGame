@@ -8,5 +8,5 @@ script = ExtResource("1_dajc8")
 image = ExtResource("1_xw1os")
 difficulty = 2
 dish_name = "Whole Onion"
-description = "Theres layers to this cooking things"
+description = "There's layers to this cooking thing"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"
