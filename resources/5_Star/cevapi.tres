@@ -7,6 +7,6 @@
 script = ExtResource("2_ltdpg")
 image = ExtResource("1_rt3hm")
 difficulty = 5
-dish_name = "Ćevapi"
-description = "Call me your Ćeva papi"
+dish_name = "Cevapi"
+description = "Call me your Ceva papi"
 metadata/_custom_type_script = "uid://b3mgnaifg3s7l"

@@ -31,11 +31,11 @@ func session_start() -> void:
 	#Max difficulty would be every half sec, min difficulty is 2.5
 	
 	if dish_resource.difficulty > 3:
-		spawn_timer.wait_time = (6 - dish_resource.difficulty) / 1
+		spawn_timer.wait_time = (6 - dish_resource.difficulty) / 1.0
 	elif dish_resource.difficulty == 3:
-		spawn_timer.wait_time = (((6 - dish_resource.difficulty) / 1.5) - 0.5)
+		spawn_timer.wait_time = ((6 - dish_resource.difficulty) / 1.5) - 0.5
 	else:
-		spawn_timer.wait_time = (((6 - dish_resource.difficulty) / 2) - 0.5)
+		spawn_timer.wait_time = ((6 - dish_resource.difficulty) / 2.0) - 0.5
 	
 	session_end_timer.start()
 	spawn_timer.start()
@@ -44,11 +44,14 @@ func session_finish() -> void:
 	session_end_timer.stop()
 	await get_tree().create_timer(0.5).timeout
 	session_sign.texture = load("res://assets/img/UI/session_win.png")
-	create_tween().set_parallel(true).tween_property(session_sign, "modulate", Color.WHITE, 0.5).from(Color.TRANSPARENT)
-	create_tween().set_parallel(true).tween_property(session_sign, "scale", Vector2(1, 1), 0.7).from(Vector2(1.4, 1.4))
+	session_sign_anim()
 	await get_tree().create_timer(2).timeout
 	Game.score = Game.score + (dish_resource.difficulty * 100)
 	Game.leave_session()
+
+func session_sign_anim() -> void:
+	create_tween().set_parallel(true).tween_property(session_sign, "modulate", Color.WHITE, 0.3).from(Color.TRANSPARENT)
+	create_tween().set_parallel(true).tween_property(session_sign, "scale", Vector2(1, 1), 0.7).from(Vector2(2, 2))
 
 func create_spawn_field() -> void:
 	base_rect = Rect2(paper_background.position, paper_background.size)
@@ -96,7 +99,6 @@ func pull_random_point() -> Vector2:
 	var random_side: int = randi_range(0, 3)
 	var random_point: Vector2 = sides[random_side].lerp(sides[(random_side + 1) % 4],randf())
 	
-	print(random_point)
 	return random_point
 
 func game_over() -> void:
@@ -106,8 +108,7 @@ func game_over() -> void:
 
 	await get_tree().create_timer(0.5).timeout
 	session_sign.texture = load("res://assets/img/UI/session_lost.png")
-	create_tween().set_parallel(true).tween_property(session_sign, "modulate", Color.WHITE, 0.5).from(Color.TRANSPARENT)
-	create_tween().set_parallel(true).tween_property(session_sign, "scale", Vector2(1, 1), 0.7).from(Vector2(1.4, 1.4))
+	session_sign_anim()
 
 	await get_tree().create_timer(2).timeout
 

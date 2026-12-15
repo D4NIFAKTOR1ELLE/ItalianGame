@@ -69,6 +69,7 @@ func teardown():
 	Transition.fade_out()
 	
 	score = 0
+	countdown_to_finish = 5
 	dishes_completed = []
 	
 	if dish_selection:

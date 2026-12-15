@@ -11,7 +11,6 @@ var left_side: Vector2
 var right_side: Vector2
 
 func init() -> void:
-	
 	left_side = (Game.session.sides[0] + Game.session.sides[3]) / 2
 	right_side = (Game.session.sides[1] + Game.session.sides[2]) / 2
 	
